@@ -1,0 +1,9 @@
+{
+  "portfolio_label": "Synthetic portfolio simulation",
+  "portfolio_records": 100000,
+  "validated_sample_label": "Validated on sample real maintenance logs",
+  "validated_source": "NYC Open Data–style housing service requests (public maintenance categories)",
+  "validated_records": 5200,
+  "validated_date": "2024-01-01 to 2025-05-01",
+  "is_validated_sample": true
+}

@@ -1,6 +1,6 @@
 # Maintenance Intelligence Graph
 
-**Live demo:** `https://YOUR-APP.vercel.app` ← replace after deploy
+**Live demo:** https://maintenance-intelligence-graph.vercel.app
 
 Predictive maintenance & operational intelligence for property management — mission control for building operations.
 
@@ -37,9 +37,23 @@ chmod +x start.sh stop.sh scripts/sync-vercel-data.sh
 ./start.sh
 ```
 
-Open **http://127.0.0.1:3000**
+Open **http://127.0.0.1:3000** — starts on the **Overview** landing page, then **Enter Mission Control**.
 
 First run generates data (~2–4 min). Later runs use cache.
+
+### App routes
+
+| Route | Purpose |
+|-------|---------|
+| `/` | Project overview — what it does, pipeline, stack |
+| `/login` | Demo roles: Property Manager (one property) vs Regional Director (portfolio) |
+| `/dashboard` | Mission Control — KPIs, heat map, recommendations |
+| `/predictions` | Unit risk table — search `U-305` / `Building B`, export CSV/PDF top 20 |
+| `/map` | Portfolio map (Mapbox if `NEXT_PUBLIC_MAPBOX_TOKEN` set, else grid fallback) |
+| `/heatmap` | Building risk tiles |
+| `/graph` | Maintenance intelligence graph |
+| `/simulator` | HVAC fix slider — savings vs do-nothing |
+| `/copilot` | Full-page Operations Copilot |
 
 ## Deploy to Vercel (recommended for portfolio)
 
@@ -71,6 +85,14 @@ git add frontend/src/data/insights.json && git push
 | **Forecast** | Prophet chart + XGBoost feature importance |
 | **AI Copilot** | Floating panel, citations, “Explain Why” integration |
 | **Recommendations** | Analysis / impact / schedule modals |
+| **Overview landing** | Explains product, pipeline, and links into the demo |
+| **Unit search & export** | Jump to units; CSV/PDF export of top 20 at-risk units |
+| **Validated sample data** | Banner + label from NYC-style public maintenance CSV (~5.2K rows) |
+| **Auth + roles (demo)** | Manager sees `PROP-002`; Director sees full portfolio |
+| **Cost simulator** | “Fix HVAC in Building B this month” savings estimate |
+| **Portfolio map** | Mapbox building markers colored by risk |
+
+Optional env: `NEXT_PUBLIC_MAPBOX_TOKEN` for live map tiles.
 
 ## Architecture
 

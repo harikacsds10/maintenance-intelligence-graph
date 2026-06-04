@@ -117,6 +117,10 @@ export interface GraphData {
 export interface Insights {
   kpis: KPIs;
   unit_risk_predictions: UnitRisk[];
+  building_risks?: BuildingRisk[];
+  monthly_trend?: DashboardData["monthly_trend"];
+  issue_breakdown?: DashboardData["issue_breakdown"];
+  high_risk_summary?: DashboardData["high_risk_summary"];
   recurring_issues: { issue_type: string; repeat_rate_pct: number; affected_units: number }[];
   recommendations: Recommendation[];
   graph: GraphData;

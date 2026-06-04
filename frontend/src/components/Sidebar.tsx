@@ -4,18 +4,24 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   Activity,
+  Calculator,
   GitBranch,
+  Home,
   LayoutDashboard,
   Map,
+  MapPin,
   Radio,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const nav = [
-  { href: "/", label: "Mission Control", icon: LayoutDashboard },
-  { href: "/graph", label: "Intelligence Graph", icon: GitBranch },
+  { href: "/", label: "Overview", icon: Home },
+  { href: "/dashboard", label: "Mission Control", icon: LayoutDashboard },
+  { href: "/map", label: "Portfolio Map", icon: MapPin },
   { href: "/heatmap", label: "Risk Heat Map", icon: Map },
-  { href: "/predictions", label: "Forecast", icon: Activity },
+  { href: "/predictions", label: "Forecast & Risk", icon: Activity },
+  { href: "/simulator", label: "Cost Simulator", icon: Calculator },
+  { href: "/graph", label: "Intelligence Graph", icon: GitBranch },
 ];
 
 export function Sidebar() {
@@ -23,7 +29,7 @@ export function Sidebar() {
 
   return (
     <aside className="fixed inset-y-0 left-0 z-30 hidden w-56 flex-col border-r border-[#1F2430] bg-[#08090D]/95 backdrop-blur-xl md:flex">
-      <div className="flex items-center gap-3 border-b border-[#1F2430] px-4 py-5">
+      <Link href="/" className="flex items-center gap-3 border-b border-[#1F2430] px-4 py-5">
         <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#8B5CF6]/20 ring-1 ring-[#8B5CF6]/30">
           <Radio className="h-4 w-4 text-[#8B5CF6]" />
         </div>
@@ -31,8 +37,8 @@ export function Sidebar() {
           <p className="text-sm font-semibold text-[#F8FAFC]">MIG</p>
           <p className="text-[10px] text-[#94A3B8]">Operations Graph</p>
         </div>
-      </div>
-      <nav className="flex-1 space-y-0.5 p-3">
+      </Link>
+      <nav className="flex-1 space-y-0.5 overflow-y-auto p-3">
         {nav.map(({ href, label, icon: Icon }) => (
           <Link
             key={href}
@@ -50,13 +56,9 @@ export function Sidebar() {
         ))}
       </nav>
       <div className="border-t border-[#1F2430] p-4">
-        <div className="flex items-center gap-2">
-          <span className="relative flex h-2 w-2">
-            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#22C55E] opacity-40" />
-            <span className="relative inline-flex h-2 w-2 rounded-full bg-[#22C55E]" />
-          </span>
-          <p className="text-[10px] text-[#94A3B8]">System live · 100K orders</p>
-        </div>
+        <Link href="/login" className="text-[10px] text-[#8B5CF6] hover:underline">
+          Demo roles →
+        </Link>
       </div>
     </aside>
   );

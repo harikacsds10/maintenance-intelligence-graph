@@ -15,4 +15,6 @@ fi
 
 mkdir -p "$(dirname "$DST")"
 cp "$SRC" "$DST"
+META_SRC="$ROOT/frontend/src/data/data_meta.json"
 echo "✓ Synced insights.json → frontend/src/data/insights.json ($(wc -c < "$DST" | tr -d ' ') bytes)"
+echo "✓ data_meta.json included for validation banner"

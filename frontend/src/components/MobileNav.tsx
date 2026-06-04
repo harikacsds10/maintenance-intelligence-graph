@@ -2,14 +2,15 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Activity, GitBranch, LayoutDashboard, Map } from "lucide-react";
+import { Activity, Home, LayoutDashboard, MapPin, Calculator } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const links = [
-  { href: "/", icon: LayoutDashboard, label: "Home" },
-  { href: "/graph", icon: GitBranch, label: "Graph" },
-  { href: "/heatmap", icon: Map, label: "Risk" },
-  { href: "/predictions", icon: Activity, label: "Forecast" },
+  { href: "/", icon: Home, label: "Home" },
+  { href: "/dashboard", icon: LayoutDashboard, label: "Ops" },
+  { href: "/map", icon: MapPin, label: "Map" },
+  { href: "/predictions", icon: Activity, label: "Risk" },
+  { href: "/simulator", icon: Calculator, label: "Cost" },
 ];
 
 export function MobileNav() {

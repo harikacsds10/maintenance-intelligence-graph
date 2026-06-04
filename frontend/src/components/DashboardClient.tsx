@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { motion } from "framer-motion";
 import { IssueBarChart, VolumeChart } from "@/components/Charts";
 import { HeroHealthScore } from "@/components/HeroHealthScore";
@@ -12,6 +12,10 @@ import { DemoBadge } from "@/components/DemoBadge";
 import { AlertBanner } from "@/components/AlertBanner";
 import { BuildingDrillDown } from "@/components/BuildingDrillDown";
 import { MainContent } from "@/components/MainContent";
+import { DataSourceBanner } from "@/components/DataSourceBanner";
+import { RoleBadge } from "@/components/RoleBadge";
+import { useRole } from "@/lib/role-context";
+import { filterInsightsByProperty } from "@/lib/filter-by-role";
 import type { BuildingRisk, DashboardData, Insights } from "@/lib/api";
 import { formatCurrency, formatNumber } from "@/lib/utils";
 
@@ -20,26 +24,51 @@ interface DashboardClientProps {
   insights: Insights;
 }
 
-export function DashboardClient({ dashboard, insights }: DashboardClientProps) {
+export function DashboardClient({ dashboard: rawDashboard, insights: rawInsights }: DashboardClientProps) {
+  const { propertyId } = useRole();
+  const [selectedBuilding, setSelectedBuilding] = useState<BuildingRisk | null>(null);
+
+  const insights = useMemo(
+    () => filterInsightsByProperty(rawInsights, propertyId),
+    [rawInsights, propertyId]
+  );
+
+  const dashboard = useMemo(() => {
+    if (!propertyId) return rawDashboard;
+    return {
+      ...rawDashboard,
+      kpis: insights.kpis,
+      building_risks: insights.building_risks ?? rawDashboard.building_risks,
+      high_risk_summary:
+        insights.high_risk_summary ?? rawDashboard.high_risk_summary,
+    };
+  }, [rawDashboard, insights, propertyId]);
+
   const { kpis, monthly_trend, issue_breakdown, building_risks, high_risk_summary } =
     dashboard;
   const recommendations = insights.recommendations ?? [];
   const totalSavings = recommendations.reduce((s, r) => s + r.estimated_savings, 0);
   const topBuilding = building_risks[0];
-  const [selectedBuilding, setSelectedBuilding] = useState<BuildingRisk | null>(null);
 
   return (
     <MainContent>
       <motion.header
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        className="mb-4 flex flex-col items-center gap-3 text-center"
+        className="mb-4 flex flex-wrap items-start justify-between gap-3"
       >
-        <p className="text-[10px] font-medium uppercase tracking-[0.3em] text-[#94A3B8]">
-          Mission Control · Property Operations
-        </p>
-        <DemoBadge />
+        <div className="text-center md:text-left">
+          <p className="text-[10px] font-medium uppercase tracking-[0.3em] text-[#94A3B8]">
+            Mission Control · Property Operations
+          </p>
+          <div className="mt-2 flex justify-center md:justify-start">
+            <DemoBadge />
+          </div>
+        </div>
+        <RoleBadge />
       </motion.header>
+
+      <DataSourceBanner />
 
       <HeroHealthScore score={kpis.portfolio_health_score} delta={3} />
 
@@ -83,10 +112,7 @@ export function DashboardClient({ dashboard, insights }: DashboardClientProps) {
         <h2 className="mb-4 text-sm font-semibold tracking-wide text-[#F8FAFC]">
           Portfolio Risk Heat Map
         </h2>
-        <RiskHeatMap
-          buildings={building_risks}
-          onSelectBuilding={setSelectedBuilding}
-        />
+        <RiskHeatMap buildings={building_risks} onSelectBuilding={setSelectedBuilding} />
       </div>
 
       <BuildingDrillDown
