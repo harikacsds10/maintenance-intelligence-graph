@@ -1,25 +1,17 @@
 import { AlertTriangle } from "lucide-react";
 import { RiskHeatMap } from "@/components/RiskHeatMap";
 import { GlassCard } from "@/components/ui/GlassCard";
-import { fetchAPI, type DashboardData } from "@/lib/api";
+import { loadDashboardPage } from "@/lib/load-data";
 
-async function getData() {
-  try {
-    return { dashboard: await fetchAPI<DashboardData>("/api/dashboard"), error: null };
-  } catch {
-    return { dashboard: null, error: "Backend unavailable" };
-  }
-}
-
-export default async function HeatMapPage() {
-  const { dashboard, error } = await getData();
+export default function HeatMapPage() {
+  const { dashboard, error } = loadDashboardPage();
 
   if (error || !dashboard) {
     return (
       <div className="flex min-h-screen items-center justify-center p-8 pr-[396px]">
         <GlassCard className="text-center">
           <AlertTriangle className="mx-auto h-8 w-8 text-[#FACC15]" />
-          <p className="mt-2 text-[#94A3B8]">Start the backend with ./start.sh</p>
+          <p className="mt-2 text-[#94A3B8]">Demo data missing — sync and redeploy.</p>
         </GlassCard>
       </div>
     );

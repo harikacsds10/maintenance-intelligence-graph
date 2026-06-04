@@ -1,16 +1,8 @@
 import { AlertTriangle } from "lucide-react";
 import { GraphViz } from "@/components/GraphViz";
 import { GlassCard } from "@/components/ui/GlassCard";
-import { fetchAPI, type GraphData } from "@/lib/api";
+import { loadGraphPage } from "@/lib/load-data";
 import { theme } from "@/lib/theme";
-
-async function getGraph() {
-  try {
-    return { graph: await fetchAPI<GraphData>("/api/graph"), error: null };
-  } catch {
-    return { graph: null, error: "Backend unavailable" };
-  }
-}
 
 const LEGEND = [
   { label: "Property", color: theme.nodes.Property },
@@ -21,15 +13,15 @@ const LEGEND = [
   { label: "Technician", color: theme.nodes.Technician },
 ];
 
-export default async function GraphPage() {
-  const { graph, error } = await getGraph();
+export default function GraphPage() {
+  const { graph, error } = loadGraphPage();
 
   if (error || !graph) {
     return (
       <div className="flex min-h-screen items-center justify-center p-8 pr-[396px]">
         <GlassCard className="text-center">
           <AlertTriangle className="mx-auto h-8 w-8 text-[#FACC15]" />
-          <p className="mt-2 text-[#94A3B8]">Start the backend with ./start.sh</p>
+          <p className="mt-2 text-[#94A3B8]">Demo data missing — sync and redeploy.</p>
         </GlassCard>
       </div>
     );

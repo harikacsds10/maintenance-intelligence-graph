@@ -1,26 +1,18 @@
 import { AlertTriangle } from "lucide-react";
 import { ForecastChart } from "@/components/Charts";
 import { GlassCard } from "@/components/ui/GlassCard";
-import { fetchAPI, type Insights } from "@/lib/api";
+import { loadInsightsPage } from "@/lib/load-data";
 import { riskBgClass } from "@/lib/theme";
 
-async function getPredictions() {
-  try {
-    return { data: await fetchAPI<Insights>("/api/insights"), error: null };
-  } catch {
-    return { data: null, error: "Backend unavailable" };
-  }
-}
-
-export default async function PredictionsPage() {
-  const { data, error } = await getPredictions();
+export default function PredictionsPage() {
+  const { data, error } = loadInsightsPage();
 
   if (error || !data) {
     return (
       <div className="flex min-h-screen items-center justify-center p-8 pr-[396px]">
         <GlassCard className="text-center">
           <AlertTriangle className="mx-auto h-8 w-8 text-[#FACC15]" />
-          <p className="mt-2 text-[#94A3B8]">Start the backend with ./start.sh</p>
+          <p className="mt-2 text-[#94A3B8]">Demo data missing — sync and redeploy.</p>
         </GlassCard>
       </div>
     );
