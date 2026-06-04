@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #08090d;
+  --card: #111318;
+  --border: #1f2430;
+  --text: #f8fafc;
+  --text-secondary: #94a3b8;
+  --risk-low: #22c55e;
+  --risk-medium: #facc15;
+  --risk-high: #f97316;
+  --risk-critical: #ef4444;
+  --ai-violet: #8b5cf6;
+  --ai-glow: rgba(139, 92, 246, 0.35);
+}
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--text);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --color-muted: var(--text-secondary);
+  --color-violet-ai: var(--ai-violet);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+/* Subtle grid background — mission control feel */
+.bg-mission {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(139, 92, 246, 0.08), transparent),
+    linear-gradient(rgba(31, 36, 48, 0.4) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(31, 36, 48, 0.4) 1px, transparent 1px);
+  background-size: 100% 100%, 48px 48px, 48px 48px;
+}
+
+/* Glassmorphism */
+.glass {
+  background: rgba(17, 19, 24, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(31, 36, 48, 0.8);
+  box-shadow:
+    0 4px 24px rgba(0, 0, 0, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.glass:hover {
+  transform: translateY(-2px);
+  border-color: rgba(139, 92, 246, 0.2);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.35),
+    0 0 0 1px rgba(139, 92, 246, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.glass-ai {
+  border-color: rgba(139, 92, 246, 0.35);
+  box-shadow:
+    0 4px 24px rgba(0, 0, 0, 0.25),
+    0 0 20px var(--ai-glow),
+    inset 0 1px 0 rgba(139, 92, 246, 0.1);
+}
+
+.glass-ai:hover {
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.35),
+    0 0 32px var(--ai-glow),
+    inset 0 1px 0 rgba(139, 92, 246, 0.15);
+}
+
+/* Health score pulse */
+@keyframes health-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.92; transform: scale(1.01); }
+}
+
+.health-pulse {
+  animation: health-pulse 3s ease-in-out infinite;
+}
+
+/* Violet glow for AI elements */
+.ai-glow-text {
+  text-shadow: 0 0 24px var(--ai-glow);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2d3548;
+}
+
+/* Typing cursor for copilot */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+.typing-cursor::after {
+  content: "▋";
+  animation: blink 1s step-end infinite;
+  color: var(--ai-violet);
+  margin-left: 2px;
+}

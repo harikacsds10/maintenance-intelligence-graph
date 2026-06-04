@@ -1,0 +1,3683 @@
+{
+  "generated_at": "2026-06-03T20:38:44.257505+00:00",
+  "kpis": {
+    "portfolio_health_score": 54.0,
+    "total_work_orders": 100000,
+    "total_units": 1947,
+    "total_properties": 8,
+    "repeat_maintenance_rate_pct": 87.3,
+    "avg_resolution_hours": 19.2,
+    "cost_per_unit": 15934.47,
+    "work_order_backlog": 275,
+    "volume_change_pct": 2.3,
+    "hvac_failure_change_pct": 11.6,
+    "total_maintenance_cost": 31024417.71
+  },
+  "unit_risk_predictions": [
+    {
+      "unit_id": "PROP-003-BLD-D-U008",
+      "building_id": "PROP-003-BLD-D",
+      "property_id": "PROP-003",
+      "risk_score": 98.8,
+      "predicted_issue": "Water Heater Failure",
+      "horizon_days": 60,
+      "probability_pct": 98.8,
+      "total_prior_orders": 41
+    },
+    {
+      "unit_id": "PROP-002-BLD-D-U052",
+      "building_id": "PROP-002-BLD-D",
+      "property_id": "PROP-002",
+      "risk_score": 98.7,
+      "predicted_issue": "Water Heater Failure",
+      "horizon_days": 60,
+      "probability_pct": 98.7,
+      "total_prior_orders": 60
+    },
+    {
+      "unit_id": "PROP-008-BLD-B-U006",
+      "building_id": "PROP-008-BLD-B",
+      "property_id": "PROP-008",
+      "risk_score": 98.5,
+      "predicted_issue": "Water Heater Failure",
+      "horizon_days": 60,
+      "probability_pct": 98.5,
+      "total_prior_orders": 53
+    },
+    {
+      "unit_id": "PROP-008-BLD-D-U005",
+      "building_id": "PROP-008-BLD-D",
+      "property_id": "PROP-008",
+      "risk_score": 98.2,
+      "predicted_issue": "Mold Complaint",
+      "horizon_days": 60,
+      "probability_pct": 98.2,
+      "total_prior_orders": 51
+    },
+    {
+      "unit_id": "PROP-008-BLD-E-U034",
+      "building_id": "PROP-008-BLD-E",
+      "property_id": "PROP-008",
+      "risk_score": 98.2,
+      "predicted_issue": "Water Heater Failure",
+      "horizon_days": 60,
+      "probability_pct": 98.2,
+      "total_prior_orders": 48
+    },
+    {
+      "unit_id": "PROP-002-BLD-A-U034",
+      "building_id": "PROP-002-BLD-A",
+      "property_id": "PROP-002",
+      "risk_score": 98.1,
+      "predicted_issue": "Pipe Corrosion",
+      "horizon_days": 60,
+      "probability_pct": 98.1,
+      "total_prior_orders": 62
+    },
+    {
+      "unit_id": "PROP-002-BLD-A-U038",
+      "building_id": "PROP-002-BLD-A",
+      "property_id": "PROP-002",
+      "risk_score": 98.0,
+      "predicted_issue": "HVAC Failure",
+      "horizon_days": 60,
+      "probability_pct": 98.0,
+      "total_prior_orders": 47
+    },
+    {
+      "unit_id": "PROP-002-BLD-C-U001",
+      "building_id": "PROP-002-BLD-C",
+      "property_id": "PROP-002",
+      "risk_score": 98.0,
+      "predicted_issue": "Temperature Complaint",
+      "horizon_days": 60,
+      "probability_pct": 98.0,
+      "total_prior_orders": 38
+    },
+    {
+      "unit_id": "PROP-003-BLD-A-U061",
+      "building_id": "PROP-003-BLD-A",
+      "property_id": "PROP-003",
+      "risk_score": 98.0,
+      "predicted_issue": "Plumbing Leak",
+      "horizon_days": 60,
+      "probability_pct": 98.0,
+      "total_prior_orders": 39
+    },
+    {
+      "unit_id": "PROP-003-BLD-C-U018",
+      "building_id": "PROP-003-BLD-C",
+      "property_id": "PROP-003",
+      "risk_score": 98.0,
+      "predicted_issue": "Mold Complaint",
+      "horizon_days": 60,
+      "probability_pct": 98.0,
+      "total_prior_orders": 43
+    },
+    {
+      "unit_id": "PROP-007-BLD-C-U060",
+      "building_id": "PROP-007-BLD-C",
+      "property_id": "PROP-007",
+      "risk_score": 98.0,
+      "predicted_issue": "Water Heater Failure",
+      "horizon_days": 60,
+      "probability_pct": 98.0,
+      "total_prior_orders": 50
+    },
+    {
+      "unit_id": "PROP-008-BLD-D-U016",
+      "building_id": "PROP-008-BLD-D",
+      "property_id": "PROP-008",
+      "risk_score": 98.0,
+      "predicted_issue": "Window Seal Failure",
+      "horizon_days": 60,
+      "probability_pct": 98.0,
+      "total_prior_orders": 53
+    },
+    {
+      "unit_id": "PROP-004-BLD-A-U069",
+      "building_id": "PROP-004-BLD-A",
+      "property_id": "PROP-004",
+      "risk_score": 97.9,
+      "predicted_issue": "Pipe Corrosion",
+      "horizon_days": 60,
+      "probability_pct": 97.9,
+      "total_prior_orders": 51
+    },
+    {
+      "unit_id": "PROP-004-BLD-E-U026",
+      "building_id": "PROP-004-BLD-E",
+      "property_id": "PROP-004",
+      "risk_score": 97.9,
+      "predicted_issue": "HVAC Failure",
+      "horizon_days": 60,
+      "probability_pct": 97.9,
+      "total_prior_orders": 37
+    },
+    {
+      "unit_id": "PROP-006-BLD-B-U027",
+      "building_id": "PROP-006-BLD-B",
+      "property_id": "PROP-006",
+      "risk_score": 97.9,
+      "predicted_issue": "Water Heater Failure",
+      "horizon_days": 60,
+      "probability_pct": 97.9,
+      "total_prior_orders": 38
+    },
+    {
+      "unit_id": "PROP-008-BLD-C-U001",
+      "building_id": "PROP-008-BLD-C",
+      "property_id": "PROP-008",
+      "risk_score": 97.9,
+      "predicted_issue": "Water Heater Failure",
+      "horizon_days": 60,
+      "probability_pct": 97.9,
+      "total_prior_orders": 52
+    },
+    {
+      "unit_id": "PROP-008-BLD-C-U026",
+      "building_id": "PROP-008-BLD-C",
+      "property_id": "PROP-008",
+      "risk_score": 97.9,
+      "predicted_issue": "HVAC Failure",
+      "horizon_days": 60,
+      "probability_pct": 97.9,
+      "total_prior_orders": 56
+    },
+    {
+      "unit_id": "PROP-003-BLD-E-U055",
+      "building_id": "PROP-003-BLD-E",
+      "property_id": "PROP-003",
+      "risk_score": 97.8,
+      "predicted_issue": "Appliance Malfunction",
+      "horizon_days": 60,
+      "probability_pct": 97.8,
+      "total_prior_orders": 43
+    },
+    {
+      "unit_id": "PROP-004-BLD-C-U009",
+      "building_id": "PROP-004-BLD-C",
+      "property_id": "PROP-004",
+      "risk_score": 97.7,
+      "predicted_issue": "Mold Complaint",
+      "horizon_days": 60,
+      "probability_pct": 97.7,
+      "total_prior_orders": 51
+    },
+    {
+      "unit_id": "PROP-004-BLD-D-U008",
+      "building_id": "PROP-004-BLD-D",
+      "property_id": "PROP-004",
+      "risk_score": 97.7,
+      "predicted_issue": "Pipe Corrosion",
+      "horizon_days": 60,
+      "probability_pct": 97.7,
+      "total_prior_orders": 45
+    },
+    {
+      "unit_id": "PROP-005-BLD-B-U012",
+      "building_id": "PROP-005-BLD-B",
+      "property_id": "PROP-005",
+      "risk_score": 97.7,
+      "predicted_issue": "Water Heater Failure",
+      "horizon_days": 60,
+      "probability_pct": 97.7,
+      "total_prior_orders": 32
+    },
+    {
+      "unit_id": "PROP-005-BLD-C-U036",
+      "building_id": "PROP-005-BLD-C",
+      "property_id": "PROP-005",
+      "risk_score": 97.7,
+      "predicted_issue": "Water Heater Failure",
+      "horizon_days": 60,
+      "probability_pct": 97.7,
+      "total_prior_orders": 35
+    },
+    {
+      "unit_id": "PROP-008-BLD-A-U038",
+      "building_id": "PROP-008-BLD-A",
+      "property_id": "PROP-008",
+      "risk_score": 97.7,
+      "predicted_issue": "Temperature Complaint",
+      "horizon_days": 60,
+      "probability_pct": 97.7,
+      "total_prior_orders": 53
+    },
+    {
+      "unit_id": "PROP-002-BLD-A-U039",
+      "building_id": "PROP-002-BLD-A",
+      "property_id": "PROP-002",
+      "risk_score": 97.6,
+      "predicted_issue": "HVAC Failure",
+      "horizon_days": 60,
+      "probability_pct": 97.6,
+      "total_prior_orders": 43
+    },
+    {
+      "unit_id": "PROP-002-BLD-C-U010",
+      "building_id": "PROP-002-BLD-C",
+      "property_id": "PROP-002",
+      "risk_score": 97.6,
+      "predicted_issue": "Appliance Malfunction",
+      "horizon_days": 60,
+      "probability_pct": 97.6,
+      "total_prior_orders": 49
+    },
+    {
+      "unit_id": "PROP-002-BLD-C-U048",
+      "building_id": "PROP-002-BLD-C",
+      "property_id": "PROP-002",
+      "risk_score": 97.6,
+      "predicted_issue": "Water Heater Failure",
+      "horizon_days": 60,
+      "probability_pct": 97.6,
+      "total_prior_orders": 49
+    },
+    {
+      "unit_id": "PROP-002-BLD-E-U023",
+      "building_id": "PROP-002-BLD-E",
+      "property_id": "PROP-002",
+      "risk_score": 97.6,
+      "predicted_issue": "HVAC Failure",
+      "horizon_days": 60,
+      "probability_pct": 97.6,
+      "total_prior_orders": 54
+    },
+    {
+      "unit_id": "PROP-003-BLD-E-U023",
+      "building_id": "PROP-003-BLD-E",
+      "property_id": "PROP-003",
+      "risk_score": 97.6,
+      "predicted_issue": "Water Heater Failure",
+      "horizon_days": 60,
+      "probability_pct": 97.6,
+      "total_prior_orders": 46
+    },
+    {
+      "unit_id": "PROP-006-BLD-C-U043",
+      "building_id": "PROP-006-BLD-C",
+      "property_id": "PROP-006",
+      "risk_score": 97.6,
+      "predicted_issue": "Drain Clog",
+      "horizon_days": 60,
+      "probability_pct": 97.6,
+      "total_prior_orders": 47
+    },
+    {
+      "unit_id": "PROP-007-BLD-C-U001",
+      "building_id": "PROP-007-BLD-C",
+      "property_id": "PROP-007",
+      "risk_score": 97.6,
+      "predicted_issue": "Water Heater Failure",
+      "horizon_days": 60,
+      "probability_pct": 97.6,
+      "total_prior_orders": 39
+    },
+    {
+      "unit_id": "PROP-008-BLD-B-U032",
+      "building_id": "PROP-008-BLD-B",
+      "property_id": "PROP-008",
+      "risk_score": 97.6,
+      "predicted_issue": "Water Heater Failure",
+      "horizon_days": 60,
+      "probability_pct": 97.6,
+      "total_prior_orders": 68
+    },
+    {
+      "unit_id": "PROP-001-BLD-C-U043",
+      "building_id": "PROP-001-BLD-C",
+      "property_id": "PROP-001",
+      "risk_score": 97.5,
+      "predicted_issue": "Mold Complaint",
+      "horizon_days": 60,
+      "probability_pct": 97.5,
+      "total_prior_orders": 46
+    },
+    {
+      "unit_id": "PROP-002-BLD-D-U036",
+      "building_id": "PROP-002-BLD-D",
+      "property_id": "PROP-002",
+      "risk_score": 97.5,
+      "predicted_issue": "Temperature Complaint",
+      "horizon_days": 60,
+      "probability_pct": 97.5,
+      "total_prior_orders": 68
+    },
+    {
+      "unit_id": "PROP-006-BLD-C-U045",
+      "building_id": "PROP-006-BLD-C",
+      "property_id": "PROP-006",
+      "risk_score": 97.5,
+      "predicted_issue": "Appliance Malfunction",
+      "horizon_days": 60,
+      "probability_pct": 97.5,
+      "total_prior_orders": 50
+    },
+    {
+      "unit_id": "PROP-008-BLD-C-U029",
+      "building_id": "PROP-008-BLD-C",
+      "property_id": "PROP-008",
+      "risk_score": 97.5,
+      "predicted_issue": "Drain Clog",
+      "horizon_days": 60,
+      "probability_pct": 97.5,
+      "total_prior_orders": 52
+    },
+    {
+      "unit_id": "PROP-008-BLD-E-U047",
+      "building_id": "PROP-008-BLD-E",
+      "property_id": "PROP-008",
+      "risk_score": 97.5,
+      "predicted_issue": "HVAC Failure",
+      "horizon_days": 60,
+      "probability_pct": 97.5,
+      "total_prior_orders": 55
+    },
+    {
+      "unit_id": "PROP-001-BLD-C-U008",
+      "building_id": "PROP-001-BLD-C",
+      "property_id": "PROP-001",
+      "risk_score": 97.4,
+      "predicted_issue": "Appliance Malfunction",
+      "horizon_days": 60,
+      "probability_pct": 97.4,
+      "total_prior_orders": 35
+    },
+    {
+      "unit_id": "PROP-002-BLD-C-U003",
+      "building_id": "PROP-002-BLD-C",
+      "property_id": "PROP-002",
+      "risk_score": 97.4,
+      "predicted_issue": "Mold Complaint",
+      "horizon_days": 60,
+      "probability_pct": 97.4,
+      "total_prior_orders": 56
+    },
+    {
+      "unit_id": "PROP-003-BLD-A-U044",
+      "building_id": "PROP-003-BLD-A",
+      "property_id": "PROP-003",
+      "risk_score": 97.4,
+      "predicted_issue": "Mold Complaint",
+      "horizon_days": 60,
+      "probability_pct": 97.4,
+      "total_prior_orders": 48
+    },
+    {
+      "unit_id": "PROP-005-BLD-B-U028",
+      "building_id": "PROP-005-BLD-B",
+      "property_id": "PROP-005",
+      "risk_score": 97.4,
+      "predicted_issue": "Water Heater Failure",
+      "horizon_days": 60,
+      "probability_pct": 97.4,
+      "total_prior_orders": 51
+    },
+    {
+      "unit_id": "PROP-008-BLD-D-U007",
+      "building_id": "PROP-008-BLD-D",
+      "property_id": "PROP-008",
+      "risk_score": 97.4,
+      "predicted_issue": "Temperature Complaint",
+      "horizon_days": 60,
+      "probability_pct": 97.4,
+      "total_prior_orders": 50
+    },
+    {
+      "unit_id": "PROP-002-BLD-B-U004",
+      "building_id": "PROP-002-BLD-B",
+      "property_id": "PROP-002",
+      "risk_score": 97.3,
+      "predicted_issue": "Water Heater Failure",
+      "horizon_days": 60,
+      "probability_pct": 97.3,
+      "total_prior_orders": 51
+    },
+    {
+      "unit_id": "PROP-003-BLD-E-U071",
+      "building_id": "PROP-003-BLD-E",
+      "property_id": "PROP-003",
+      "risk_score": 97.3,
+      "predicted_issue": "Water Heater Failure",
+      "horizon_days": 60,
+      "probability_pct": 97.3,
+      "total_prior_orders": 41
+    },
+    {
+      "unit_id": "PROP-004-BLD-C-U029",
+      "building_id": "PROP-004-BLD-C",
+      "property_id": "PROP-004",
+      "risk_score": 97.3,
+      "predicted_issue": "Pipe Corrosion",
+      "horizon_days": 60,
+      "probability_pct": 97.3,
+      "total_prior_orders": 51
+    },
+    {
+      "unit_id": "PROP-005-BLD-A-U037",
+      "building_id": "PROP-005-BLD-A",
+      "property_id": "PROP-005",
+      "risk_score": 97.3,
+      "predicted_issue": "Temperature Complaint",
+      "horizon_days": 60,
+      "probability_pct": 97.3,
+      "total_prior_orders": 53
+    },
+    {
+      "unit_id": "PROP-006-BLD-A-U041",
+      "building_id": "PROP-006-BLD-A",
+      "property_id": "PROP-006",
+      "risk_score": 97.3,
+      "predicted_issue": "Mold Complaint",
+      "horizon_days": 60,
+      "probability_pct": 97.3,
+      "total_prior_orders": 51
+    },
+    {
+      "unit_id": "PROP-006-BLD-C-U001",
+      "building_id": "PROP-006-BLD-C",
+      "property_id": "PROP-006",
+      "risk_score": 97.3,
+      "predicted_issue": "Pipe Corrosion",
+      "horizon_days": 60,
+      "probability_pct": 97.3,
+      "total_prior_orders": 64
+    },
+    {
+      "unit_id": "PROP-007-BLD-C-U043",
+      "building_id": "PROP-007-BLD-C",
+      "property_id": "PROP-007",
+      "risk_score": 97.3,
+      "predicted_issue": "Roof Leak",
+      "horizon_days": 60,
+      "probability_pct": 97.3,
+      "total_prior_orders": 56
+    },
+    {
+      "unit_id": "PROP-002-BLD-A-U010",
+      "building_id": "PROP-002-BLD-A",
+      "property_id": "PROP-002",
+      "risk_score": 97.2,
+      "predicted_issue": "Pressure Issue",
+      "horizon_days": 60,
+      "probability_pct": 97.2,
+      "total_prior_orders": 51
+    },
+    {
+      "unit_id": "PROP-002-BLD-A-U024",
+      "building_id": "PROP-002-BLD-A",
+      "property_id": "PROP-002",
+      "risk_score": 97.2,
+      "predicted_issue": "Water Heater Failure",
+      "horizon_days": 60,
+      "probability_pct": 97.2,
+      "total_prior_orders": 42
+    }
+  ],
+  "feature_importance": {
+    "total_orders": 0.1119,
+    "avg_cost": 0.196,
+    "avg_resolution": 0.1522,
+    "avg_satisfaction": 0.1411,
+    "hvac_count": 0.0364,
+    "plumbing_count": 0.0634,
+    "repeat_issues": 0.0439,
+    "unit_age": 0.0777,
+    "building_age": 0.081,
+    "days_since_last": 0.0963
+  },
+  "recurring_issues": [
+    {
+      "issue_type": "Water Heater Failure",
+      "repeat_rate_pct": 97.1,
+      "affected_units": 1878,
+      "max_per_unit": 13,
+      "total_occurrences": 9646
+    },
+    {
+      "issue_type": "HVAC Failure",
+      "repeat_rate_pct": 94.6,
+      "affected_units": 1830,
+      "max_per_unit": 14,
+      "total_occurrences": 8397
+    },
+    {
+      "issue_type": "Temperature Complaint",
+      "repeat_rate_pct": 94.4,
+      "affected_units": 1819,
+      "max_per_unit": 12,
+      "total_occurrences": 8430
+    },
+    {
+      "issue_type": "Pipe Corrosion",
+      "repeat_rate_pct": 91.9,
+      "affected_units": 1757,
+      "max_per_unit": 13,
+      "total_occurrences": 7751
+    },
+    {
+      "issue_type": "Plumbing Leak",
+      "repeat_rate_pct": 89.9,
+      "affected_units": 1707,
+      "max_per_unit": 12,
+      "total_occurrences": 7166
+    },
+    {
+      "issue_type": "Mold Complaint",
+      "repeat_rate_pct": 89.2,
+      "affected_units": 1687,
+      "max_per_unit": 12,
+      "total_occurrences": 6825
+    },
+    {
+      "issue_type": "Pressure Issue",
+      "repeat_rate_pct": 88.8,
+      "affected_units": 1671,
+      "max_per_unit": 11,
+      "total_occurrences": 6454
+    },
+    {
+      "issue_type": "Minor Leak",
+      "repeat_rate_pct": 88.6,
+      "affected_units": 1666,
+      "max_per_unit": 10,
+      "total_occurrences": 6572
+    },
+    {
+      "issue_type": "Drain Clog",
+      "repeat_rate_pct": 84.2,
+      "affected_units": 1551,
+      "max_per_unit": 10,
+      "total_occurrences": 5879
+    },
+    {
+      "issue_type": "Roof Leak",
+      "repeat_rate_pct": 82.4,
+      "affected_units": 1494,
+      "max_per_unit": 9,
+      "total_occurrences": 5459
+    },
+    {
+      "issue_type": "Window Seal Failure",
+      "repeat_rate_pct": 82.4,
+      "affected_units": 1513,
+      "max_per_unit": 11,
+      "total_occurrences": 5459
+    },
+    {
+      "issue_type": "Appliance Malfunction",
+      "repeat_rate_pct": 81.5,
+      "affected_units": 1494,
+      "max_per_unit": 11,
+      "total_occurrences": 5542
+    },
+    {
+      "issue_type": "Pest Control",
+      "repeat_rate_pct": 81.0,
+      "affected_units": 1491,
+      "max_per_unit": 11,
+      "total_occurrences": 5524
+    },
+    {
+      "issue_type": "Electrical Issue",
+      "repeat_rate_pct": 80.9,
+      "affected_units": 1493,
+      "max_per_unit": 10,
+      "total_occurrences": 5433
+    },
+    {
+      "issue_type": "Door/Lock Issue",
+      "repeat_rate_pct": 80.5,
+      "affected_units": 1465,
+      "max_per_unit": 10,
+      "total_occurrences": 5463
+    }
+  ],
+  "issue_clusters": [],
+  "volume_forecast": {
+    "history": [
+      {
+        "date": "2024-01",
+        "volume": 1945,
+        "actual": true
+      },
+      {
+        "date": "2024-02",
+        "volume": 1720,
+        "actual": true
+      },
+      {
+        "date": "2024-03",
+        "volume": 1890,
+        "actual": true
+      },
+      {
+        "date": "2024-04",
+        "volume": 1863,
+        "actual": true
+      },
+      {
+        "date": "2024-05",
+        "volume": 1934,
+        "actual": true
+      },
+      {
+        "date": "2024-06",
+        "volume": 1357,
+        "actual": true
+      },
+      {
+        "date": "2024-07",
+        "volume": 1849,
+        "actual": true
+      },
+      {
+        "date": "2024-08",
+        "volume": 1893,
+        "actual": true
+      },
+      {
+        "date": "2024-09",
+        "volume": 1793,
+        "actual": true
+      },
+      {
+        "date": "2024-10",
+        "volume": 1900,
+        "actual": true
+      },
+      {
+        "date": "2024-11",
+        "volume": 1824,
+        "actual": true
+      },
+      {
+        "date": "2024-12",
+        "volume": 1796,
+        "actual": true
+      },
+      {
+        "date": "2025-01",
+        "volume": 1816,
+        "actual": true
+      },
+      {
+        "date": "2025-02",
+        "volume": 1630,
+        "actual": true
+      },
+      {
+        "date": "2025-03",
+        "volume": 1817,
+        "actual": true
+      },
+      {
+        "date": "2025-04",
+        "volume": 1774,
+        "actual": true
+      },
+      {
+        "date": "2025-05",
+        "volume": 1862,
+        "actual": true
+      },
+      {
+        "date": "2025-06",
+        "volume": 1417,
+        "actual": true
+      }
+    ],
+    "forecast": [
+      {
+        "date": "2025-07",
+        "volume": 1801,
+        "lower": 1522,
+        "upper": 2077,
+        "actual": false
+      },
+      {
+        "date": "2025-08",
+        "volume": 1840,
+        "lower": 1552,
+        "upper": 2143,
+        "actual": false
+      },
+      {
+        "date": "2025-09",
+        "volume": 1732,
+        "lower": 1439,
+        "upper": 1996,
+        "actual": false
+      },
+      {
+        "date": "2025-10",
+        "volume": 1832,
+        "lower": 1561,
+        "upper": 2118,
+        "actual": false
+      },
+      {
+        "date": "2025-11",
+        "volume": 1749,
+        "lower": 1457,
+        "upper": 2017,
+        "actual": false
+      },
+      {
+        "date": "2025-12",
+        "volume": 1803,
+        "lower": 1505,
+        "upper": 2068,
+        "actual": false
+      }
+    ],
+    "trend_pct": 37.8,
+    "seasonal_peak_months": [
+      "May",
+      "Jan",
+      "Mar"
+    ]
+  },
+  "monthly_trend": [
+    {
+      "month": "2023-07",
+      "volume": 1930,
+      "cost": 587021.0
+    },
+    {
+      "month": "2023-08",
+      "volume": 1929,
+      "cost": 601765.0
+    },
+    {
+      "month": "2023-09",
+      "volume": 1818,
+      "cost": 560039.0
+    },
+    {
+      "month": "2023-10",
+      "volume": 1916,
+      "cost": 584552.0
+    },
+    {
+      "month": "2023-11",
+      "volume": 1736,
+      "cost": 528648.0
+    },
+    {
+      "month": "2023-12",
+      "volume": 1963,
+      "cost": 617587.0
+    },
+    {
+      "month": "2024-01",
+      "volume": 1929,
+      "cost": 575816.0
+    },
+    {
+      "month": "2024-02",
+      "volume": 1767,
+      "cost": 536170.0
+    },
+    {
+      "month": "2024-03",
+      "volume": 1959,
+      "cost": 605139.0
+    },
+    {
+      "month": "2024-04",
+      "volume": 1846,
+      "cost": 574475.0
+    },
+    {
+      "month": "2024-05",
+      "volume": 1973,
+      "cost": 613024.0
+    },
+    {
+      "month": "2024-06",
+      "volume": 1928,
+      "cost": 591310.0
+    },
+    {
+      "month": "2024-07",
+      "volume": 1896,
+      "cost": 587609.0
+    },
+    {
+      "month": "2024-08",
+      "volume": 1910,
+      "cost": 588040.0
+    },
+    {
+      "month": "2024-09",
+      "volume": 1861,
+      "cost": 589249.0
+    },
+    {
+      "month": "2024-10",
+      "volume": 1972,
+      "cost": 593536.0
+    },
+    {
+      "month": "2024-11",
+      "volume": 1906,
+      "cost": 603591.0
+    },
+    {
+      "month": "2024-12",
+      "volume": 1866,
+      "cost": 594481.0
+    },
+    {
+      "month": "2025-01",
+      "volume": 1909,
+      "cost": 601835.0
+    },
+    {
+      "month": "2025-02",
+      "volume": 1749,
+      "cost": 546781.0
+    },
+    {
+      "month": "2025-03",
+      "volume": 1865,
+      "cost": 588708.0
+    },
+    {
+      "month": "2025-04",
+      "volume": 1913,
+      "cost": 612832.0
+    },
+    {
+      "month": "2025-05",
+      "volume": 1926,
+      "cost": 577368.0
+    },
+    {
+      "month": "2025-06",
+      "volume": 65,
+      "cost": 18139.0
+    }
+  ],
+  "issue_breakdown": [
+    {
+      "issue": "Water Heater Failure",
+      "count": 9646
+    },
+    {
+      "issue": "Temperature Complaint",
+      "count": 8430
+    },
+    {
+      "issue": "HVAC Failure",
+      "count": 8397
+    },
+    {
+      "issue": "Pipe Corrosion",
+      "count": 7751
+    },
+    {
+      "issue": "Plumbing Leak",
+      "count": 7166
+    },
+    {
+      "issue": "Mold Complaint",
+      "count": 6825
+    },
+    {
+      "issue": "Minor Leak",
+      "count": 6572
+    },
+    {
+      "issue": "Pressure Issue",
+      "count": 6454
+    },
+    {
+      "issue": "Drain Clog",
+      "count": 5879
+    },
+    {
+      "issue": "Appliance Malfunction",
+      "count": 5542
+    }
+  ],
+  "building_risks": [
+    {
+      "building_id": "PROP-007-BLD-C",
+      "property_id": "PROP-007",
+      "label": "C",
+      "risk_score": 45.1,
+      "total_orders": 4051,
+      "hvac_pct": 8.0,
+      "avg_cost": 317.39
+    },
+    {
+      "building_id": "PROP-002-BLD-C",
+      "property_id": "PROP-002",
+      "label": "C",
+      "risk_score": 44.5,
+      "total_orders": 3972,
+      "hvac_pct": 8.1,
+      "avg_cost": 305.78
+    },
+    {
+      "building_id": "PROP-003-BLD-A",
+      "property_id": "PROP-003",
+      "label": "A",
+      "risk_score": 44.3,
+      "total_orders": 3931,
+      "hvac_pct": 8.2,
+      "avg_cost": 300.01
+    },
+    {
+      "building_id": "PROP-007-BLD-A",
+      "property_id": "PROP-007",
+      "label": "A",
+      "risk_score": 43.3,
+      "total_orders": 3828,
+      "hvac_pct": 8.0,
+      "avg_cost": 310.46
+    },
+    {
+      "building_id": "PROP-001-BLD-B",
+      "property_id": "PROP-001",
+      "label": "B",
+      "risk_score": 43.2,
+      "total_orders": 3831,
+      "hvac_pct": 7.9,
+      "avg_cost": 312.07
+    },
+    {
+      "building_id": "PROP-003-BLD-E",
+      "property_id": "PROP-003",
+      "label": "E",
+      "risk_score": 43.1,
+      "total_orders": 3833,
+      "hvac_pct": 7.9,
+      "avg_cost": 311.23
+    },
+    {
+      "building_id": "PROP-005-BLD-B",
+      "property_id": "PROP-005",
+      "label": "B",
+      "risk_score": 42.1,
+      "total_orders": 3726,
+      "hvac_pct": 8.2,
+      "avg_cost": 308.04
+    },
+    {
+      "building_id": "PROP-008-BLD-C",
+      "property_id": "PROP-008",
+      "label": "C",
+      "risk_score": 41.4,
+      "total_orders": 3614,
+      "hvac_pct": 8.6,
+      "avg_cost": 312.91
+    },
+    {
+      "building_id": "PROP-004-BLD-A",
+      "property_id": "PROP-004",
+      "label": "A",
+      "risk_score": 39.6,
+      "total_orders": 3486,
+      "hvac_pct": 7.8,
+      "avg_cost": 316.39
+    },
+    {
+      "building_id": "PROP-005-BLD-C",
+      "property_id": "PROP-005",
+      "label": "C",
+      "risk_score": 39.2,
+      "total_orders": 3439,
+      "hvac_pct": 8.6,
+      "avg_cost": 314.45
+    },
+    {
+      "building_id": "PROP-006-BLD-A",
+      "property_id": "PROP-006",
+      "label": "A",
+      "risk_score": 39.0,
+      "total_orders": 3397,
+      "hvac_pct": 8.9,
+      "avg_cost": 313.18
+    },
+    {
+      "building_id": "PROP-002-BLD-D",
+      "property_id": "PROP-002",
+      "label": "D",
+      "risk_score": 37.1,
+      "total_orders": 3190,
+      "hvac_pct": 8.8,
+      "avg_cost": 303.37
+    },
+    {
+      "building_id": "PROP-008-BLD-D",
+      "property_id": "PROP-008",
+      "label": "D",
+      "risk_score": 36.8,
+      "total_orders": 3167,
+      "hvac_pct": 8.8,
+      "avg_cost": 301.82
+    },
+    {
+      "building_id": "PROP-003-BLD-B",
+      "property_id": "PROP-003",
+      "label": "B",
+      "risk_score": 35.9,
+      "total_orders": 3087,
+      "hvac_pct": 9.0,
+      "avg_cost": 305.05
+    },
+    {
+      "building_id": "PROP-004-BLD-C",
+      "property_id": "PROP-004",
+      "label": "C",
+      "risk_score": 35.2,
+      "total_orders": 3025,
+      "hvac_pct": 8.3,
+      "avg_cost": 315.46
+    }
+  ],
+  "graph": {
+    "node_count": 2025,
+    "edge_count": 8443,
+    "top_central_issues": [],
+    "communities": [
+      {
+        "id": 0,
+        "size": 366,
+        "sample": [
+          "PROP-002-BLD-E-U014",
+          "PROP-005-BLD-A-U024",
+          "PROP-003-BLD-C-U038",
+          "PROP-008-BLD-E-U013",
+          "PROP-006-BLD-B-U003"
+        ]
+      },
+      {
+        "id": 1,
+        "size": 261,
+        "sample": [
+          "PROP-008-BLD-E-U019",
+          "PROP-001-BLD-B-U069",
+          "PROP-007-BLD-C-U041",
+          "PROP-004-BLD-B-U009",
+          "PROP-005-BLD-A-U043"
+        ]
+      },
+      {
+        "id": 2,
+        "size": 175,
+        "sample": [
+          "PROP-007-BLD-A-U017",
+          "PROP-001-BLD-B-U023",
+          "PROP-001-BLD-B-U040",
+          "PROP-003-BLD-E-U047",
+          "PROP-004-BLD-C-U041"
+        ]
+      },
+      {
+        "id": 3,
+        "size": 167,
+        "sample": [
+          "PROP-004-BLD-D-U026",
+          "PROP-002-BLD-A-U026",
+          "PROP-004-BLD-B-U029",
+          "PROP-004-BLD-A-U026",
+          "PROP-003-BLD-A-U009"
+        ]
+      },
+      {
+        "id": 4,
+        "size": 157,
+        "sample": [
+          "PROP-003-BLD-A-U016",
+          "PROP-002-BLD-D-U013",
+          "PROP-006-BLD-D-U040",
+          "PROP-001-BLD-B-U016",
+          "PROP-001-BLD-B-U027"
+        ]
+      },
+      {
+        "id": 5,
+        "size": 140,
+        "sample": [
+          "PROP-003-BLD-E-U045",
+          "PROP-004-BLD-B-U024",
+          "PROP-001-BLD-A",
+          "PROP-001-BLD-A-U018",
+          "PROP-002-BLD-D-U029"
+        ]
+      }
+    ],
+    "root_causes": [
+      {
+        "root_cause": "Water Heater Failure",
+        "downstream_issues": [
+          "HVAC Failure",
+          "Plumbing Leak",
+          "Drain Clog",
+          "Mold Complaint",
+          "Pipe Corrosion",
+          "Minor Leak"
+        ],
+        "impact_score": 14,
+        "chain_example": [
+          "Water Heater Failure",
+          "HVAC Failure"
+        ]
+      },
+      {
+        "root_cause": "Temperature Complaint",
+        "downstream_issues": [
+          "HVAC Failure",
+          "Plumbing Leak",
+          "Drain Clog",
+          "Pipe Corrosion",
+          "Mold Complaint",
+          "Water Heater Failure"
+        ],
+        "impact_score": 14,
+        "chain_example": [
+          "Temperature Complaint",
+          "Water Heater Failure",
+          "HVAC Failure"
+        ]
+      },
+      {
+        "root_cause": "HVAC Failure",
+        "downstream_issues": [
+          "Plumbing Leak",
+          "Drain Clog",
+          "Pipe Corrosion",
+          "Mold Complaint",
+          "Water Heater Failure",
+          "Minor Leak"
+        ],
+        "impact_score": 14,
+        "chain_example": [
+          "HVAC Failure",
+          "Water Heater Failure"
+        ]
+      },
+      {
+        "root_cause": "Pipe Corrosion",
+        "downstream_issues": [
+          "HVAC Failure",
+          "Plumbing Leak",
+          "Drain Clog",
+          "Mold Complaint",
+          "Water Heater Failure",
+          "Minor Leak"
+        ],
+        "impact_score": 14,
+        "chain_example": [
+          "Pipe Corrosion",
+          "Water Heater Failure",
+          "HVAC Failure"
+        ]
+      },
+      {
+        "root_cause": "Plumbing Leak",
+        "downstream_issues": [
+          "HVAC Failure",
+          "Drain Clog",
+          "Pipe Corrosion",
+          "Mold Complaint",
+          "Water Heater Failure",
+          "Minor Leak"
+        ],
+        "impact_score": 14,
+        "chain_example": [
+          "Plumbing Leak",
+          "Water Heater Failure",
+          "HVAC Failure"
+        ]
+      },
+      {
+        "root_cause": "Mold Complaint",
+        "downstream_issues": [
+          "HVAC Failure",
+          "Plumbing Leak",
+          "Drain Clog",
+          "Pipe Corrosion",
+          "Water Heater Failure",
+          "Minor Leak"
+        ],
+        "impact_score": 14,
+        "chain_example": [
+          "Mold Complaint",
+          "Water Heater Failure",
+          "HVAC Failure"
+        ]
+      },
+      {
+        "root_cause": "Minor Leak",
+        "downstream_issues": [
+          "HVAC Failure",
+          "Plumbing Leak",
+          "Drain Clog",
+          "Pipe Corrosion",
+          "Water Heater Failure",
+          "Mold Complaint"
+        ],
+        "impact_score": 14,
+        "chain_example": [
+          "Minor Leak",
+          "Water Heater Failure",
+          "HVAC Failure"
+        ]
+      },
+      {
+        "root_cause": "Pressure Issue",
+        "downstream_issues": [
+          "HVAC Failure",
+          "Plumbing Leak",
+          "Drain Clog",
+          "Pipe Corrosion",
+          "Water Heater Failure",
+          "Mold Complaint"
+        ],
+        "impact_score": 14,
+        "chain_example": [
+          "Pressure Issue",
+          "Water Heater Failure",
+          "HVAC Failure"
+        ]
+      }
+    ],
+    "visualization": {
+      "nodes": [
+        {
+          "id": "PROP-002-BLD-A",
+          "label": "A",
+          "type": "Building",
+          "size": 5
+        },
+        {
+          "id": "PROP-003-BLD-A",
+          "label": "A",
+          "type": "Building",
+          "size": 5
+        },
+        {
+          "id": "Electrical Issue",
+          "label": "Electrical Issue",
+          "type": "IssueType",
+          "size": 5433
+        },
+        {
+          "id": "PROP-003-BLD-C-U038",
+          "label": "U038",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "Water Heater Failure",
+          "label": "Water Heater Failure",
+          "type": "IssueType",
+          "size": 9646
+        },
+        {
+          "id": "PROP-007-BLD-A",
+          "label": "A",
+          "type": "Building",
+          "size": 5
+        },
+        {
+          "id": "PROP-005-BLD-B-U006",
+          "label": "U006",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "PROP-008-BLD-D-U046",
+          "label": "U046",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "PROP-002-BLD-C-U078",
+          "label": "U078",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "PROP-005-BLD-C-U023",
+          "label": "U023",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "PROP-005-BLD-B-U040",
+          "label": "U040",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "PROP-002-BLD-E",
+          "label": "E",
+          "type": "Building",
+          "size": 5
+        },
+        {
+          "id": "PROP-008-BLD-D",
+          "label": "D",
+          "type": "Building",
+          "size": 5
+        },
+        {
+          "id": "PROP-004-BLD-C",
+          "label": "C",
+          "type": "Building",
+          "size": 5
+        },
+        {
+          "id": "Pest Control",
+          "label": "Pest Control",
+          "type": "IssueType",
+          "size": 5524
+        },
+        {
+          "id": "Drain Clog",
+          "label": "Drain Clog",
+          "type": "IssueType",
+          "size": 5879
+        },
+        {
+          "id": "PROP-004-BLD-A-U058",
+          "label": "U058",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "PROP-002-BLD-E-U027",
+          "label": "U027",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "Roof Leak",
+          "label": "Roof Leak",
+          "type": "IssueType",
+          "size": 5459
+        },
+        {
+          "id": "PROP-004-BLD-A",
+          "label": "A",
+          "type": "Building",
+          "size": 5
+        },
+        {
+          "id": "PROP-004-BLD-E",
+          "label": "E",
+          "type": "Building",
+          "size": 5
+        },
+        {
+          "id": "PROP-005-BLD-B",
+          "label": "B",
+          "type": "Building",
+          "size": 5
+        },
+        {
+          "id": "PROP-005-BLD-C",
+          "label": "C",
+          "type": "Building",
+          "size": 5
+        },
+        {
+          "id": "PROP-004-BLD-E-U004",
+          "label": "U004",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "PROP-006-BLD-B-U018",
+          "label": "U018",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "PROP-002-BLD-A-U041",
+          "label": "U041",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "Plumbing Leak",
+          "label": "Plumbing Leak",
+          "type": "IssueType",
+          "size": 7166
+        },
+        {
+          "id": "Mold Complaint",
+          "label": "Mold Complaint",
+          "type": "IssueType",
+          "size": 6825
+        },
+        {
+          "id": "Minor Leak",
+          "label": "Minor Leak",
+          "type": "IssueType",
+          "size": 6572
+        },
+        {
+          "id": "PROP-003-BLD-C",
+          "label": "C",
+          "type": "Building",
+          "size": 5
+        },
+        {
+          "id": "Appliance Malfunction",
+          "label": "Appliance Malfunction",
+          "type": "IssueType",
+          "size": 5542
+        },
+        {
+          "id": "PROP-008-BLD-C",
+          "label": "C",
+          "type": "Building",
+          "size": 5
+        },
+        {
+          "id": "PROP-006-BLD-B",
+          "label": "B",
+          "type": "Building",
+          "size": 5
+        },
+        {
+          "id": "PROP-002-BLD-E-U038",
+          "label": "U038",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "Window Seal Failure",
+          "label": "Window Seal Failure",
+          "type": "IssueType",
+          "size": 5459
+        },
+        {
+          "id": "Pressure Issue",
+          "label": "Pressure Issue",
+          "type": "IssueType",
+          "size": 6454
+        },
+        {
+          "id": "PROP-007-BLD-B-U025",
+          "label": "U025",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "PROP-005-BLD-C-U003",
+          "label": "U003",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "PROP-005-BLD-B-U007",
+          "label": "U007",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "PROP-002-BLD-C",
+          "label": "C",
+          "type": "Building",
+          "size": 5
+        },
+        {
+          "id": "HVAC Failure",
+          "label": "HVAC Failure",
+          "type": "IssueType",
+          "size": 8397
+        },
+        {
+          "id": "Pipe Corrosion",
+          "label": "Pipe Corrosion",
+          "type": "IssueType",
+          "size": 7751
+        },
+        {
+          "id": "PROP-004-BLD-C-U038",
+          "label": "U038",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "PROP-007-BLD-B",
+          "label": "B",
+          "type": "Building",
+          "size": 5
+        },
+        {
+          "id": "PROP-008-BLD-C-U014",
+          "label": "U014",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "PROP-003-BLD-A-U067",
+          "label": "U067",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "PROP-008-BLD-C-U034",
+          "label": "U034",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "Temperature Complaint",
+          "label": "Temperature Complaint",
+          "type": "IssueType",
+          "size": 8430
+        },
+        {
+          "id": "PROP-007-BLD-A-U020",
+          "label": "U020",
+          "type": "Unit",
+          "size": 5
+        },
+        {
+          "id": "Door/Lock Issue",
+          "label": "Door/Lock Issue",
+          "type": "IssueType",
+          "size": 5463
+        }
+      ],
+      "links": [
+        {
+          "source": "PROP-002-BLD-A",
+          "target": "PROP-002-BLD-A-U041",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "PROP-003-BLD-A",
+          "target": "PROP-003-BLD-A-U067",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "Electrical Issue",
+          "target": "Pressure Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 349
+        },
+        {
+          "source": "Electrical Issue",
+          "target": "Pipe Corrosion",
+          "relation": "RECURRED_AFTER",
+          "weight": 403
+        },
+        {
+          "source": "Electrical Issue",
+          "target": "Mold Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 356
+        },
+        {
+          "source": "Electrical Issue",
+          "target": "Pest Control",
+          "relation": "RECURRED_AFTER",
+          "weight": 308
+        },
+        {
+          "source": "Electrical Issue",
+          "target": "Roof Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 290
+        },
+        {
+          "source": "Electrical Issue",
+          "target": "Plumbing Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 379
+        },
+        {
+          "source": "Electrical Issue",
+          "target": "Water Heater Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 488
+        },
+        {
+          "source": "Electrical Issue",
+          "target": "Appliance Malfunction",
+          "relation": "RECURRED_AFTER",
+          "weight": 268
+        },
+        {
+          "source": "Electrical Issue",
+          "target": "Temperature Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 449
+        },
+        {
+          "source": "Electrical Issue",
+          "target": "HVAC Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 431
+        },
+        {
+          "source": "Electrical Issue",
+          "target": "Drain Clog",
+          "relation": "RECURRED_AFTER",
+          "weight": 295
+        },
+        {
+          "source": "Electrical Issue",
+          "target": "Window Seal Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 289
+        },
+        {
+          "source": "Electrical Issue",
+          "target": "Door/Lock Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 307
+        },
+        {
+          "source": "Electrical Issue",
+          "target": "Minor Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 350
+        },
+        {
+          "source": "PROP-003-BLD-C-U038",
+          "target": "Pipe Corrosion",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-003-BLD-C-U038",
+          "target": "Temperature Complaint",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-003-BLD-C-U038",
+          "target": "Water Heater Failure",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-003-BLD-C-U038",
+          "target": "HVAC Failure",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-003-BLD-C-U038",
+          "target": "Drain Clog",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "Water Heater Failure",
+          "target": "HVAC Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 799
+        },
+        {
+          "source": "Water Heater Failure",
+          "target": "Mold Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 600
+        },
+        {
+          "source": "Water Heater Failure",
+          "target": "Pressure Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 632
+        },
+        {
+          "source": "Water Heater Failure",
+          "target": "Temperature Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 798
+        },
+        {
+          "source": "Water Heater Failure",
+          "target": "Drain Clog",
+          "relation": "RECURRED_AFTER",
+          "weight": 554
+        },
+        {
+          "source": "Water Heater Failure",
+          "target": "Roof Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 523
+        },
+        {
+          "source": "Water Heater Failure",
+          "target": "Pipe Corrosion",
+          "relation": "RECURRED_AFTER",
+          "weight": 735
+        },
+        {
+          "source": "Water Heater Failure",
+          "target": "Minor Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 589
+        },
+        {
+          "source": "Water Heater Failure",
+          "target": "Plumbing Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 661
+        },
+        {
+          "source": "Water Heater Failure",
+          "target": "Door/Lock Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 480
+        },
+        {
+          "source": "Water Heater Failure",
+          "target": "Pest Control",
+          "relation": "RECURRED_AFTER",
+          "weight": 469
+        },
+        {
+          "source": "Water Heater Failure",
+          "target": "Electrical Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 522
+        },
+        {
+          "source": "Water Heater Failure",
+          "target": "Appliance Malfunction",
+          "relation": "RECURRED_AFTER",
+          "weight": 479
+        },
+        {
+          "source": "Water Heater Failure",
+          "target": "Window Seal Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 495
+        },
+        {
+          "source": "PROP-007-BLD-A",
+          "target": "PROP-007-BLD-A-U020",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-B-U006",
+          "target": "Roof Leak",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-B-U006",
+          "target": "Pipe Corrosion",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-B-U006",
+          "target": "Drain Clog",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-008-BLD-D-U046",
+          "target": "Door/Lock Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-008-BLD-D-U046",
+          "target": "Electrical Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-008-BLD-D-U046",
+          "target": "Pipe Corrosion",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-008-BLD-D-U046",
+          "target": "HVAC Failure",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-008-BLD-D-U046",
+          "target": "Minor Leak",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-008-BLD-D-U046",
+          "target": "Water Heater Failure",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-002-BLD-C-U078",
+          "target": "Door/Lock Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-002-BLD-C-U078",
+          "target": "Pressure Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-002-BLD-C-U078",
+          "target": "Water Heater Failure",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-002-BLD-C-U078",
+          "target": "Temperature Complaint",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-C-U023",
+          "target": "Pipe Corrosion",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-C-U023",
+          "target": "Door/Lock Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-C-U023",
+          "target": "HVAC Failure",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-C-U023",
+          "target": "Temperature Complaint",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-C-U023",
+          "target": "Mold Complaint",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-C-U023",
+          "target": "Drain Clog",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-B-U040",
+          "target": "Pest Control",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-B-U040",
+          "target": "Roof Leak",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-B-U040",
+          "target": "Minor Leak",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-B-U040",
+          "target": "Plumbing Leak",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-B-U040",
+          "target": "HVAC Failure",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-B-U040",
+          "target": "Temperature Complaint",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-002-BLD-E",
+          "target": "PROP-002-BLD-E-U038",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "PROP-002-BLD-E",
+          "target": "PROP-002-BLD-E-U027",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "PROP-008-BLD-D",
+          "target": "PROP-008-BLD-D-U046",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "PROP-004-BLD-C",
+          "target": "PROP-004-BLD-C-U038",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "Pest Control",
+          "target": "Window Seal Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 297
+        },
+        {
+          "source": "Pest Control",
+          "target": "HVAC Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 467
+        },
+        {
+          "source": "Pest Control",
+          "target": "Plumbing Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 378
+        },
+        {
+          "source": "Pest Control",
+          "target": "Pipe Corrosion",
+          "relation": "RECURRED_AFTER",
+          "weight": 399
+        },
+        {
+          "source": "Pest Control",
+          "target": "Mold Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 333
+        },
+        {
+          "source": "Pest Control",
+          "target": "Electrical Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 310
+        },
+        {
+          "source": "Pest Control",
+          "target": "Temperature Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 459
+        },
+        {
+          "source": "Pest Control",
+          "target": "Door/Lock Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 299
+        },
+        {
+          "source": "Pest Control",
+          "target": "Pressure Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 328
+        },
+        {
+          "source": "Pest Control",
+          "target": "Water Heater Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 517
+        },
+        {
+          "source": "Pest Control",
+          "target": "Roof Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 307
+        },
+        {
+          "source": "Pest Control",
+          "target": "Minor Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 365
+        },
+        {
+          "source": "Pest Control",
+          "target": "Drain Clog",
+          "relation": "RECURRED_AFTER",
+          "weight": 290
+        },
+        {
+          "source": "Pest Control",
+          "target": "Appliance Malfunction",
+          "relation": "RECURRED_AFTER",
+          "weight": 290
+        },
+        {
+          "source": "Drain Clog",
+          "target": "Electrical Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 331
+        },
+        {
+          "source": "Drain Clog",
+          "target": "Plumbing Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 427
+        },
+        {
+          "source": "Drain Clog",
+          "target": "Pest Control",
+          "relation": "RECURRED_AFTER",
+          "weight": 288
+        },
+        {
+          "source": "Drain Clog",
+          "target": "Window Seal Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 302
+        },
+        {
+          "source": "Drain Clog",
+          "target": "Roof Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 311
+        },
+        {
+          "source": "Drain Clog",
+          "target": "Water Heater Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 521
+        },
+        {
+          "source": "Drain Clog",
+          "target": "Temperature Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 482
+        },
+        {
+          "source": "Drain Clog",
+          "target": "Appliance Malfunction",
+          "relation": "RECURRED_AFTER",
+          "weight": 305
+        },
+        {
+          "source": "Drain Clog",
+          "target": "HVAC Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 480
+        },
+        {
+          "source": "Drain Clog",
+          "target": "Mold Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 394
+        },
+        {
+          "source": "Drain Clog",
+          "target": "Pipe Corrosion",
+          "relation": "RECURRED_AFTER",
+          "weight": 465
+        },
+        {
+          "source": "Drain Clog",
+          "target": "Minor Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 359
+        },
+        {
+          "source": "Drain Clog",
+          "target": "Pressure Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 369
+        },
+        {
+          "source": "Drain Clog",
+          "target": "Door/Lock Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 303
+        },
+        {
+          "source": "PROP-004-BLD-A-U058",
+          "target": "Roof Leak",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-004-BLD-A-U058",
+          "target": "Electrical Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-004-BLD-A-U058",
+          "target": "Drain Clog",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-002-BLD-E-U027",
+          "target": "Drain Clog",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-002-BLD-E-U027",
+          "target": "Electrical Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-002-BLD-E-U027",
+          "target": "Pest Control",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-002-BLD-E-U027",
+          "target": "Minor Leak",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "Roof Leak",
+          "target": "Plumbing Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 394
+        },
+        {
+          "source": "Roof Leak",
+          "target": "Pressure Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 373
+        },
+        {
+          "source": "Roof Leak",
+          "target": "Minor Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 323
+        },
+        {
+          "source": "Roof Leak",
+          "target": "Temperature Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 433
+        },
+        {
+          "source": "Roof Leak",
+          "target": "Drain Clog",
+          "relation": "RECURRED_AFTER",
+          "weight": 333
+        },
+        {
+          "source": "Roof Leak",
+          "target": "Water Heater Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 521
+        },
+        {
+          "source": "Roof Leak",
+          "target": "Pest Control",
+          "relation": "RECURRED_AFTER",
+          "weight": 301
+        },
+        {
+          "source": "Roof Leak",
+          "target": "Electrical Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 303
+        },
+        {
+          "source": "Roof Leak",
+          "target": "HVAC Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 404
+        },
+        {
+          "source": "Roof Leak",
+          "target": "Window Seal Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 271
+        },
+        {
+          "source": "Roof Leak",
+          "target": "Door/Lock Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 280
+        },
+        {
+          "source": "Roof Leak",
+          "target": "Mold Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 359
+        },
+        {
+          "source": "Roof Leak",
+          "target": "Pipe Corrosion",
+          "relation": "RECURRED_AFTER",
+          "weight": 376
+        },
+        {
+          "source": "Roof Leak",
+          "target": "Appliance Malfunction",
+          "relation": "RECURRED_AFTER",
+          "weight": 318
+        },
+        {
+          "source": "PROP-004-BLD-A",
+          "target": "PROP-004-BLD-A-U058",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "PROP-004-BLD-E",
+          "target": "PROP-004-BLD-E-U004",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-B",
+          "target": "PROP-005-BLD-B-U006",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-B",
+          "target": "PROP-005-BLD-B-U040",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-B",
+          "target": "PROP-005-BLD-B-U007",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-C",
+          "target": "PROP-005-BLD-C-U023",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-C",
+          "target": "PROP-005-BLD-C-U003",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "PROP-004-BLD-E-U004",
+          "target": "HVAC Failure",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-004-BLD-E-U004",
+          "target": "Drain Clog",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-004-BLD-E-U004",
+          "target": "Temperature Complaint",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-004-BLD-E-U004",
+          "target": "Pressure Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-004-BLD-E-U004",
+          "target": "Water Heater Failure",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-004-BLD-E-U004",
+          "target": "Electrical Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-006-BLD-B-U018",
+          "target": "Temperature Complaint",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-006-BLD-B-U018",
+          "target": "Pest Control",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-006-BLD-B-U018",
+          "target": "Roof Leak",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-006-BLD-B-U018",
+          "target": "Minor Leak",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-006-BLD-B-U018",
+          "target": "Mold Complaint",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-002-BLD-A-U041",
+          "target": "Temperature Complaint",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-002-BLD-A-U041",
+          "target": "Electrical Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-002-BLD-A-U041",
+          "target": "Appliance Malfunction",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "Plumbing Leak",
+          "target": "Window Seal Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 402
+        },
+        {
+          "source": "Plumbing Leak",
+          "target": "Temperature Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 574
+        },
+        {
+          "source": "Plumbing Leak",
+          "target": "Pest Control",
+          "relation": "RECURRED_AFTER",
+          "weight": 386
+        },
+        {
+          "source": "Plumbing Leak",
+          "target": "Pipe Corrosion",
+          "relation": "RECURRED_AFTER",
+          "weight": 552
+        },
+        {
+          "source": "Plumbing Leak",
+          "target": "Appliance Malfunction",
+          "relation": "RECURRED_AFTER",
+          "weight": 399
+        },
+        {
+          "source": "Plumbing Leak",
+          "target": "Mold Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 482
+        },
+        {
+          "source": "Plumbing Leak",
+          "target": "Water Heater Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 674
+        },
+        {
+          "source": "Plumbing Leak",
+          "target": "HVAC Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 586
+        },
+        {
+          "source": "Plumbing Leak",
+          "target": "Pressure Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 454
+        },
+        {
+          "source": "Plumbing Leak",
+          "target": "Door/Lock Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 367
+        },
+        {
+          "source": "Plumbing Leak",
+          "target": "Roof Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 362
+        },
+        {
+          "source": "Plumbing Leak",
+          "target": "Minor Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 461
+        },
+        {
+          "source": "Plumbing Leak",
+          "target": "Electrical Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 343
+        },
+        {
+          "source": "Plumbing Leak",
+          "target": "Drain Clog",
+          "relation": "RECURRED_AFTER",
+          "weight": 385
+        },
+        {
+          "source": "Mold Complaint",
+          "target": "Appliance Malfunction",
+          "relation": "RECURRED_AFTER",
+          "weight": 352
+        },
+        {
+          "source": "Mold Complaint",
+          "target": "Temperature Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 530
+        },
+        {
+          "source": "Mold Complaint",
+          "target": "Pressure Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 459
+        },
+        {
+          "source": "Mold Complaint",
+          "target": "HVAC Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 555
+        },
+        {
+          "source": "Mold Complaint",
+          "target": "Pipe Corrosion",
+          "relation": "RECURRED_AFTER",
+          "weight": 518
+        },
+        {
+          "source": "Mold Complaint",
+          "target": "Window Seal Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 356
+        },
+        {
+          "source": "Mold Complaint",
+          "target": "Roof Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 356
+        },
+        {
+          "source": "Mold Complaint",
+          "target": "Electrical Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 341
+        },
+        {
+          "source": "Mold Complaint",
+          "target": "Minor Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 467
+        },
+        {
+          "source": "Mold Complaint",
+          "target": "Drain Clog",
+          "relation": "RECURRED_AFTER",
+          "weight": 411
+        },
+        {
+          "source": "Mold Complaint",
+          "target": "Pest Control",
+          "relation": "RECURRED_AFTER",
+          "weight": 368
+        },
+        {
+          "source": "Mold Complaint",
+          "target": "Water Heater Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 601
+        },
+        {
+          "source": "Mold Complaint",
+          "target": "Door/Lock Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 397
+        },
+        {
+          "source": "Mold Complaint",
+          "target": "Plumbing Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 452
+        },
+        {
+          "source": "Minor Leak",
+          "target": "Plumbing Leak",
+          "relation": "CAUSES",
+          "weight": 491
+        },
+        {
+          "source": "Minor Leak",
+          "target": "Mold Complaint",
+          "relation": "CAUSES",
+          "weight": 418
+        },
+        {
+          "source": "Minor Leak",
+          "target": "HVAC Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 537
+        },
+        {
+          "source": "Minor Leak",
+          "target": "Pressure Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 398
+        },
+        {
+          "source": "Minor Leak",
+          "target": "Pipe Corrosion",
+          "relation": "RECURRED_AFTER",
+          "weight": 519
+        },
+        {
+          "source": "Minor Leak",
+          "target": "Door/Lock Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 354
+        },
+        {
+          "source": "Minor Leak",
+          "target": "Water Heater Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 612
+        },
+        {
+          "source": "Minor Leak",
+          "target": "Electrical Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 331
+        },
+        {
+          "source": "Minor Leak",
+          "target": "Pest Control",
+          "relation": "RECURRED_AFTER",
+          "weight": 357
+        },
+        {
+          "source": "Minor Leak",
+          "target": "Window Seal Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 342
+        },
+        {
+          "source": "Minor Leak",
+          "target": "Temperature Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 484
+        },
+        {
+          "source": "Minor Leak",
+          "target": "Appliance Malfunction",
+          "relation": "RECURRED_AFTER",
+          "weight": 349
+        },
+        {
+          "source": "Minor Leak",
+          "target": "Roof Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 343
+        },
+        {
+          "source": "Minor Leak",
+          "target": "Drain Clog",
+          "relation": "RECURRED_AFTER",
+          "weight": 377
+        },
+        {
+          "source": "PROP-003-BLD-C",
+          "target": "PROP-003-BLD-C-U038",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "Appliance Malfunction",
+          "target": "Water Heater Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 513
+        },
+        {
+          "source": "Appliance Malfunction",
+          "target": "HVAC Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 468
+        },
+        {
+          "source": "Appliance Malfunction",
+          "target": "Electrical Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 281
+        },
+        {
+          "source": "Appliance Malfunction",
+          "target": "Minor Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 380
+        },
+        {
+          "source": "Appliance Malfunction",
+          "target": "Roof Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 295
+        },
+        {
+          "source": "Appliance Malfunction",
+          "target": "Pipe Corrosion",
+          "relation": "RECURRED_AFTER",
+          "weight": 428
+        },
+        {
+          "source": "Appliance Malfunction",
+          "target": "Mold Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 338
+        },
+        {
+          "source": "Appliance Malfunction",
+          "target": "Window Seal Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 286
+        },
+        {
+          "source": "Appliance Malfunction",
+          "target": "Door/Lock Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 275
+        },
+        {
+          "source": "Appliance Malfunction",
+          "target": "Pressure Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 364
+        },
+        {
+          "source": "Appliance Malfunction",
+          "target": "Drain Clog",
+          "relation": "RECURRED_AFTER",
+          "weight": 295
+        },
+        {
+          "source": "Appliance Malfunction",
+          "target": "Pest Control",
+          "relation": "RECURRED_AFTER",
+          "weight": 288
+        },
+        {
+          "source": "Appliance Malfunction",
+          "target": "Temperature Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 454
+        },
+        {
+          "source": "Appliance Malfunction",
+          "target": "Plumbing Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 369
+        },
+        {
+          "source": "PROP-008-BLD-C",
+          "target": "PROP-008-BLD-C-U034",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "PROP-008-BLD-C",
+          "target": "PROP-008-BLD-C-U014",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "PROP-006-BLD-B",
+          "target": "PROP-006-BLD-B-U018",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "PROP-002-BLD-E-U038",
+          "target": "Electrical Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-002-BLD-E-U038",
+          "target": "Minor Leak",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-002-BLD-E-U038",
+          "target": "Plumbing Leak",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-002-BLD-E-U038",
+          "target": "Door/Lock Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "Window Seal Failure",
+          "target": "Plumbing Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 389
+        },
+        {
+          "source": "Window Seal Failure",
+          "target": "Electrical Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 290
+        },
+        {
+          "source": "Window Seal Failure",
+          "target": "Roof Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 295
+        },
+        {
+          "source": "Window Seal Failure",
+          "target": "Mold Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 382
+        },
+        {
+          "source": "Window Seal Failure",
+          "target": "Temperature Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 428
+        },
+        {
+          "source": "Window Seal Failure",
+          "target": "Drain Clog",
+          "relation": "RECURRED_AFTER",
+          "weight": 323
+        },
+        {
+          "source": "Window Seal Failure",
+          "target": "HVAC Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 412
+        },
+        {
+          "source": "Window Seal Failure",
+          "target": "Water Heater Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 511
+        },
+        {
+          "source": "Window Seal Failure",
+          "target": "Door/Lock Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 294
+        },
+        {
+          "source": "Window Seal Failure",
+          "target": "Minor Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 352
+        },
+        {
+          "source": "Window Seal Failure",
+          "target": "Pest Control",
+          "relation": "RECURRED_AFTER",
+          "weight": 271
+        },
+        {
+          "source": "Window Seal Failure",
+          "target": "Pressure Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 330
+        },
+        {
+          "source": "Window Seal Failure",
+          "target": "Appliance Malfunction",
+          "relation": "RECURRED_AFTER",
+          "weight": 319
+        },
+        {
+          "source": "Window Seal Failure",
+          "target": "Pipe Corrosion",
+          "relation": "RECURRED_AFTER",
+          "weight": 399
+        },
+        {
+          "source": "Pressure Issue",
+          "target": "Water Heater Failure",
+          "relation": "CAUSES",
+          "weight": 598
+        },
+        {
+          "source": "Pressure Issue",
+          "target": "Roof Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 324
+        },
+        {
+          "source": "Pressure Issue",
+          "target": "Plumbing Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 419
+        },
+        {
+          "source": "Pressure Issue",
+          "target": "Temperature Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 553
+        },
+        {
+          "source": "Pressure Issue",
+          "target": "HVAC Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 479
+        },
+        {
+          "source": "Pressure Issue",
+          "target": "Appliance Malfunction",
+          "relation": "RECURRED_AFTER",
+          "weight": 333
+        },
+        {
+          "source": "Pressure Issue",
+          "target": "Mold Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 460
+        },
+        {
+          "source": "Pressure Issue",
+          "target": "Drain Clog",
+          "relation": "RECURRED_AFTER",
+          "weight": 363
+        },
+        {
+          "source": "Pressure Issue",
+          "target": "Pipe Corrosion",
+          "relation": "RECURRED_AFTER",
+          "weight": 465
+        },
+        {
+          "source": "Pressure Issue",
+          "target": "Pest Control",
+          "relation": "RECURRED_AFTER",
+          "weight": 374
+        },
+        {
+          "source": "Pressure Issue",
+          "target": "Minor Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 418
+        },
+        {
+          "source": "Pressure Issue",
+          "target": "Electrical Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 324
+        },
+        {
+          "source": "Pressure Issue",
+          "target": "Window Seal Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 364
+        },
+        {
+          "source": "Pressure Issue",
+          "target": "Door/Lock Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 337
+        },
+        {
+          "source": "PROP-007-BLD-B-U025",
+          "target": "Window Seal Failure",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-007-BLD-B-U025",
+          "target": "Mold Complaint",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-007-BLD-B-U025",
+          "target": "Plumbing Leak",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-007-BLD-B-U025",
+          "target": "Pressure Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-C-U003",
+          "target": "Temperature Complaint",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-C-U003",
+          "target": "Drain Clog",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-C-U003",
+          "target": "Pest Control",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-C-U003",
+          "target": "Window Seal Failure",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-C-U003",
+          "target": "Pressure Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-C-U003",
+          "target": "Minor Leak",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-C-U003",
+          "target": "Plumbing Leak",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-C-U003",
+          "target": "HVAC Failure",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-B-U007",
+          "target": "HVAC Failure",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-B-U007",
+          "target": "Electrical Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-B-U007",
+          "target": "Pest Control",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-B-U007",
+          "target": "Pressure Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-005-BLD-B-U007",
+          "target": "Water Heater Failure",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-002-BLD-C",
+          "target": "PROP-002-BLD-C-U078",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "HVAC Failure",
+          "target": "Temperature Complaint",
+          "relation": "CAUSES",
+          "weight": 702
+        },
+        {
+          "source": "HVAC Failure",
+          "target": "Pest Control",
+          "relation": "RECURRED_AFTER",
+          "weight": 458
+        },
+        {
+          "source": "HVAC Failure",
+          "target": "Roof Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 477
+        },
+        {
+          "source": "HVAC Failure",
+          "target": "Pipe Corrosion",
+          "relation": "RECURRED_AFTER",
+          "weight": 596
+        },
+        {
+          "source": "HVAC Failure",
+          "target": "Appliance Malfunction",
+          "relation": "RECURRED_AFTER",
+          "weight": 467
+        },
+        {
+          "source": "HVAC Failure",
+          "target": "Door/Lock Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 412
+        },
+        {
+          "source": "HVAC Failure",
+          "target": "Window Seal Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 448
+        },
+        {
+          "source": "HVAC Failure",
+          "target": "Pressure Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 522
+        },
+        {
+          "source": "HVAC Failure",
+          "target": "Minor Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 500
+        },
+        {
+          "source": "HVAC Failure",
+          "target": "Electrical Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 462
+        },
+        {
+          "source": "HVAC Failure",
+          "target": "Water Heater Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 816
+        },
+        {
+          "source": "HVAC Failure",
+          "target": "Mold Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 561
+        },
+        {
+          "source": "HVAC Failure",
+          "target": "Plumbing Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 560
+        },
+        {
+          "source": "HVAC Failure",
+          "target": "Drain Clog",
+          "relation": "RECURRED_AFTER",
+          "weight": 491
+        },
+        {
+          "source": "Pipe Corrosion",
+          "target": "Minor Leak",
+          "relation": "CAUSES",
+          "weight": 475
+        },
+        {
+          "source": "Pipe Corrosion",
+          "target": "Plumbing Leak",
+          "relation": "CAUSES",
+          "weight": 532
+        },
+        {
+          "source": "Pipe Corrosion",
+          "target": "Mold Complaint",
+          "relation": "CAUSES",
+          "weight": 520
+        },
+        {
+          "source": "Pipe Corrosion",
+          "target": "Water Heater Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 695
+        },
+        {
+          "source": "Pipe Corrosion",
+          "target": "HVAC Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 661
+        },
+        {
+          "source": "Pipe Corrosion",
+          "target": "Door/Lock Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 434
+        },
+        {
+          "source": "Pipe Corrosion",
+          "target": "Pest Control",
+          "relation": "RECURRED_AFTER",
+          "weight": 418
+        },
+        {
+          "source": "Pipe Corrosion",
+          "target": "Pressure Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 463
+        },
+        {
+          "source": "Pipe Corrosion",
+          "target": "Window Seal Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 406
+        },
+        {
+          "source": "Pipe Corrosion",
+          "target": "Roof Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 375
+        },
+        {
+          "source": "Pipe Corrosion",
+          "target": "Drain Clog",
+          "relation": "RECURRED_AFTER",
+          "weight": 452
+        },
+        {
+          "source": "Pipe Corrosion",
+          "target": "Temperature Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 638
+        },
+        {
+          "source": "Pipe Corrosion",
+          "target": "Electrical Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 416
+        },
+        {
+          "source": "Pipe Corrosion",
+          "target": "Appliance Malfunction",
+          "relation": "RECURRED_AFTER",
+          "weight": 433
+        },
+        {
+          "source": "PROP-004-BLD-C-U038",
+          "target": "HVAC Failure",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-004-BLD-C-U038",
+          "target": "Minor Leak",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-004-BLD-C-U038",
+          "target": "Electrical Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-004-BLD-C-U038",
+          "target": "Pressure Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-004-BLD-C-U038",
+          "target": "Mold Complaint",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-004-BLD-C-U038",
+          "target": "Pipe Corrosion",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-007-BLD-B",
+          "target": "PROP-007-BLD-B-U025",
+          "relation": "LOCATED_IN",
+          "weight": 1
+        },
+        {
+          "source": "PROP-008-BLD-C-U014",
+          "target": "Pest Control",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-008-BLD-C-U014",
+          "target": "Pressure Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-008-BLD-C-U014",
+          "target": "Water Heater Failure",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-003-BLD-A-U067",
+          "target": "Appliance Malfunction",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-003-BLD-A-U067",
+          "target": "Pest Control",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-003-BLD-A-U067",
+          "target": "Plumbing Leak",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-003-BLD-A-U067",
+          "target": "Minor Leak",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-003-BLD-A-U067",
+          "target": "Water Heater Failure",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-003-BLD-A-U067",
+          "target": "Mold Complaint",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-003-BLD-A-U067",
+          "target": "Temperature Complaint",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-008-BLD-C-U034",
+          "target": "Plumbing Leak",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-008-BLD-C-U034",
+          "target": "Door/Lock Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-008-BLD-C-U034",
+          "target": "Minor Leak",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "Temperature Complaint",
+          "target": "Pressure Issue",
+          "relation": "CAUSES",
+          "weight": 488
+        },
+        {
+          "source": "Temperature Complaint",
+          "target": "Water Heater Failure",
+          "relation": "CAUSES",
+          "weight": 793
+        },
+        {
+          "source": "Temperature Complaint",
+          "target": "Pipe Corrosion",
+          "relation": "RECURRED_AFTER",
+          "weight": 624
+        },
+        {
+          "source": "Temperature Complaint",
+          "target": "Pest Control",
+          "relation": "RECURRED_AFTER",
+          "weight": 489
+        },
+        {
+          "source": "Temperature Complaint",
+          "target": "Window Seal Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 464
+        },
+        {
+          "source": "Temperature Complaint",
+          "target": "Drain Clog",
+          "relation": "RECURRED_AFTER",
+          "weight": 446
+        },
+        {
+          "source": "Temperature Complaint",
+          "target": "HVAC Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 726
+        },
+        {
+          "source": "Temperature Complaint",
+          "target": "Minor Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 516
+        },
+        {
+          "source": "Temperature Complaint",
+          "target": "Mold Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 561
+        },
+        {
+          "source": "Temperature Complaint",
+          "target": "Plumbing Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 577
+        },
+        {
+          "source": "Temperature Complaint",
+          "target": "Roof Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 432
+        },
+        {
+          "source": "Temperature Complaint",
+          "target": "Door/Lock Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 486
+        },
+        {
+          "source": "Temperature Complaint",
+          "target": "Electrical Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 422
+        },
+        {
+          "source": "Temperature Complaint",
+          "target": "Appliance Malfunction",
+          "relation": "RECURRED_AFTER",
+          "weight": 455
+        },
+        {
+          "source": "PROP-007-BLD-A-U020",
+          "target": "Door/Lock Issue",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "PROP-007-BLD-A-U020",
+          "target": "HVAC Failure",
+          "relation": "REPORTED",
+          "weight": 1
+        },
+        {
+          "source": "Door/Lock Issue",
+          "target": "Pipe Corrosion",
+          "relation": "RECURRED_AFTER",
+          "weight": 427
+        },
+        {
+          "source": "Door/Lock Issue",
+          "target": "Mold Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 399
+        },
+        {
+          "source": "Door/Lock Issue",
+          "target": "Appliance Malfunction",
+          "relation": "RECURRED_AFTER",
+          "weight": 282
+        },
+        {
+          "source": "Door/Lock Issue",
+          "target": "Water Heater Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 510
+        },
+        {
+          "source": "Door/Lock Issue",
+          "target": "Drain Clog",
+          "relation": "RECURRED_AFTER",
+          "weight": 327
+        },
+        {
+          "source": "Door/Lock Issue",
+          "target": "Temperature Complaint",
+          "relation": "RECURRED_AFTER",
+          "weight": 455
+        },
+        {
+          "source": "Door/Lock Issue",
+          "target": "Pest Control",
+          "relation": "RECURRED_AFTER",
+          "weight": 262
+        },
+        {
+          "source": "Door/Lock Issue",
+          "target": "HVAC Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 466
+        },
+        {
+          "source": "Door/Lock Issue",
+          "target": "Pressure Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 300
+        },
+        {
+          "source": "Door/Lock Issue",
+          "target": "Window Seal Failure",
+          "relation": "RECURRED_AFTER",
+          "weight": 280
+        },
+        {
+          "source": "Door/Lock Issue",
+          "target": "Roof Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 296
+        },
+        {
+          "source": "Door/Lock Issue",
+          "target": "Electrical Issue",
+          "relation": "RECURRED_AFTER",
+          "weight": 282
+        },
+        {
+          "source": "Door/Lock Issue",
+          "target": "Minor Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 363
+        },
+        {
+          "source": "Door/Lock Issue",
+          "target": "Plumbing Leak",
+          "relation": "RECURRED_AFTER",
+          "weight": 367
+        }
+      ]
+    }
+  },
+  "recommendations": [
+    {
+      "id": "rec-units-water-heater",
+      "priority": "high",
+      "action": "Replace or service water heater failure equipment in units U008\u2013U006",
+      "rationale": "50 units show >65% predicted failure risk in next 60 days",
+      "risk_reduction": 28.5,
+      "estimated_savings": 18500,
+      "category": "equipment"
+    },
+    {
+      "id": "rec-seasonal",
+      "priority": "high",
+      "action": "Schedule preventative maintenance before May, Jan, Mar seasonal spike",
+      "rationale": "Forecast shows 37.8% volume increase; proactive scheduling reduces emergency calls",
+      "risk_reduction": 22.0,
+      "estimated_savings": 24000,
+      "category": "seasonal"
+    },
+    {
+      "id": "rec-root-Water Heater Failure",
+      "priority": "medium",
+      "action": "Address root cause: Water Heater Failure across affected portfolio",
+      "rationale": "Issue chain detected: Water Heater Failure \u2192 HVAC Failure",
+      "risk_reduction": 56,
+      "estimated_savings": 12000,
+      "category": "root_cause"
+    },
+    {
+      "id": "rec-root-Temperature Complain",
+      "priority": "medium",
+      "action": "Address root cause: Temperature Complaint across affected portfolio",
+      "rationale": "Issue chain detected: Temperature Complaint \u2192 Water Heater Failure \u2192 HVAC Failure",
+      "risk_reduction": 56,
+      "estimated_savings": 12000,
+      "category": "root_cause"
+    },
+    {
+      "id": "rec-repeat-Water Heater Fa",
+      "priority": "medium",
+      "action": "Launch recurring-issue program for Water Heater Failure",
+      "rationale": "97.1% repeat rate across 1878 units",
+      "risk_reduction": 48.55,
+      "estimated_savings": 819910,
+      "category": "process"
+    },
+    {
+      "id": "rec-repeat-HVAC Failure",
+      "priority": "medium",
+      "action": "Launch recurring-issue program for HVAC Failure",
+      "rationale": "94.6% repeat rate across 1830 units",
+      "risk_reduction": 47.3,
+      "estimated_savings": 713745,
+      "category": "process"
+    }
+  ],
+  "technician_metrics": [
+    {
+      "technician": "Paula Moreno",
+      "jobs_completed": 2309,
+      "avg_resolution_hours": 19.1,
+      "avg_satisfaction": 3.3,
+      "avg_cost": 308.94
+    },
+    {
+      "technician": "Patty Perez",
+      "jobs_completed": 2304,
+      "avg_resolution_hours": 19.5,
+      "avg_satisfaction": 3.3,
+      "avg_cost": 309.73
+    },
+    {
+      "technician": "Lisa Jackson",
+      "jobs_completed": 2293,
+      "avg_resolution_hours": 19.2,
+      "avg_satisfaction": 3.28,
+      "avg_cost": 312.11
+    },
+    {
+      "technician": "Ryan Munoz",
+      "jobs_completed": 2289,
+      "avg_resolution_hours": 19.1,
+      "avg_satisfaction": 3.27,
+      "avg_cost": 305.52
+    },
+    {
+      "technician": "Brittany Farmer",
+      "jobs_completed": 2289,
+      "avg_resolution_hours": 19.3,
+      "avg_satisfaction": 3.28,
+      "avg_cost": 300.79
+    },
+    {
+      "technician": "Allison Hill",
+      "jobs_completed": 2288,
+      "avg_resolution_hours": 19.2,
+      "avg_satisfaction": 3.33,
+      "avg_cost": 304.18
+    },
+    {
+      "technician": "Jamie Arnold",
+      "jobs_completed": 2284,
+      "avg_resolution_hours": 19.3,
+      "avg_satisfaction": 3.26,
+      "avg_cost": 309.05
+    },
+    {
+      "technician": "Cristian Santos",
+      "jobs_completed": 2282,
+      "avg_resolution_hours": 19.2,
+      "avg_satisfaction": 3.26,
+      "avg_cost": 299.2
+    },
+    {
+      "technician": "Holly Wood",
+      "jobs_completed": 2260,
+      "avg_resolution_hours": 19.3,
+      "avg_satisfaction": 3.3,
+      "avg_cost": 308.16
+    },
+    {
+      "technician": "Ethan Adams",
+      "jobs_completed": 2259,
+      "avg_resolution_hours": 18.6,
+      "avg_satisfaction": 3.28,
+      "avg_cost": 314.17
+    },
+    {
+      "technician": "Debra Davidson",
+      "jobs_completed": 2255,
+      "avg_resolution_hours": 18.9,
+      "avg_satisfaction": 3.29,
+      "avg_cost": 320.08
+    },
+    {
+      "technician": "Jeffrey Chavez",
+      "jobs_completed": 2254,
+      "avg_resolution_hours": 18.9,
+      "avg_satisfaction": 3.28,
+      "avg_cost": 319.51
+    }
+  ],
+  "high_risk_summary": {
+    "units_at_risk": 50,
+    "elevated_buildings": [],
+    "top_predicted_issue": "Water Heater Failure"
+  }
+}
