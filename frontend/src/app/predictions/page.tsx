@@ -1,15 +1,22 @@
 import { AlertTriangle } from "lucide-react";
 import { ForecastChart } from "@/components/Charts";
+import { FeatureImportanceChart } from "@/components/FeatureImportanceChart";
 import { GlassCard } from "@/components/ui/GlassCard";
+import { MainContent } from "@/components/MainContent";
+import { DemoBadge } from "@/components/DemoBadge";
 import { loadInsightsPage } from "@/lib/load-data";
+import { getInsights } from "@/lib/insights-server";
 import { riskBgClass } from "@/lib/theme";
 
 export default function PredictionsPage() {
   const { data, error } = loadInsightsPage();
+  const full = getInsights();
+  const featureImportance =
+    (full as { feature_importance?: Record<string, number> }).feature_importance ?? {};
 
   if (error || !data) {
     return (
-      <div className="flex min-h-screen items-center justify-center p-8 pr-[396px]">
+      <div className="flex min-h-screen items-center justify-center p-8">
         <GlassCard className="text-center">
           <AlertTriangle className="mx-auto h-8 w-8 text-[#FACC15]" />
           <p className="mt-2 text-[#94A3B8]">Demo data missing — sync and redeploy.</p>
@@ -21,22 +28,23 @@ export default function PredictionsPage() {
   const { unit_risk_predictions, volume_forecast, recurring_issues } = data;
 
   return (
-    <div className="p-8 pr-[396px]">
+    <MainContent>
       <header className="mb-8">
-        <p className="text-[10px] font-medium uppercase tracking-[0.25em] text-[#94A3B8]">
+        <DemoBadge />
+        <p className="mt-3 text-[10px] font-medium uppercase tracking-[0.25em] text-[#94A3B8]">
           Timeline Forecast
         </p>
         <h1 className="mt-1 text-2xl font-bold text-[#F8FAFC]">
           Operational Risk Forecast
         </h1>
         <p className="mt-1 text-sm text-[#94A3B8]">
-          Prophet time-series · Confidence bands · Seasonality indicators
+          XGBoost risk · Prophet forecast · SHAP feature drivers
         </p>
       </header>
 
       <GlassCard ai className="mb-8">
         <div className="mb-4 flex items-center justify-between">
-          <h2 className="text-sm font-semibold text-[#F8FAFC]">
+          <h2 className="text-sm font-semibold tracking-wide text-[#F8FAFC]">
             Maintenance Volume Forecast
           </h2>
           <span
@@ -54,26 +62,29 @@ export default function PredictionsPage() {
           history={volume_forecast.history}
           forecast={volume_forecast.forecast}
         />
-        <div className="mt-4 flex gap-6 text-xs text-[#94A3B8]">
-          <span className="flex items-center gap-2">
-            <span className="h-0.5 w-6 bg-[#F8FAFC]" /> Historical
-          </span>
-          <span className="flex items-center gap-2">
-            <span className="h-0.5 w-6 border-t-2 border-dashed border-[#8B5CF6]" /> Forecast
-          </span>
-          <span>Peaks: {volume_forecast.seasonal_peak_months.join(", ")}</span>
-        </div>
+        <p className="mt-4 text-xs text-[#94A3B8]">
+          Seasonal peaks: {volume_forecast.seasonal_peak_months.join(", ")}
+        </p>
       </GlassCard>
+
+      {Object.keys(featureImportance).length > 0 && (
+        <GlassCard className="mb-8">
+          <h2 className="mb-4 text-sm font-semibold tracking-wide text-[#F8FAFC]">
+            XGBoost Feature Importance (SHAP-style)
+          </h2>
+          <FeatureImportanceChart importance={featureImportance} />
+        </GlassCard>
+      )}
 
       <div className="grid gap-6 lg:grid-cols-2">
         <GlassCard>
-          <h2 className="mb-4 text-sm font-semibold text-[#F8FAFC]">
+          <h2 className="mb-4 text-sm font-semibold tracking-wide text-[#F8FAFC]">
             Unit Failure Risk · 60-day horizon
           </h2>
           <div className="overflow-x-auto">
             <table className="w-full text-sm">
               <thead>
-                <tr className="border-b border-[#1F2430] text-left text-[10px] uppercase tracking-wider text-[#94A3B8]">
+                <tr className="border-b border-[#1F2430] text-left text-[10px] font-medium uppercase tracking-wider text-[#94A3B8]">
                   <th className="pb-3 pr-4">Unit</th>
                   <th className="pb-3 pr-4">Building</th>
                   <th className="pb-3 pr-4">Predicted</th>
@@ -105,8 +116,8 @@ export default function PredictionsPage() {
         </GlassCard>
 
         <GlassCard>
-          <h2 className="mb-4 text-sm font-semibold text-[#F8FAFC]">
-            Recurring Patterns
+          <h2 className="mb-4 text-sm font-semibold tracking-wide text-[#F8FAFC]">
+            Recurring Patterns (HDBSCAN)
           </h2>
           <div className="space-y-2">
             {recurring_issues.slice(0, 8).map((r) => (
@@ -126,6 +137,6 @@ export default function PredictionsPage() {
           </div>
         </GlassCard>
       </div>
-    </div>
+    </MainContent>
   );
 }

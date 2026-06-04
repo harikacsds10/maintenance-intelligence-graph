@@ -1,122 +1,122 @@
 # Maintenance Intelligence Graph
 
-Predictive maintenance & operational intelligence platform for property management.
+**Live demo:** `https://YOUR-APP.vercel.app` ← replace after deploy
 
-Identifies recurring maintenance patterns, predicts unit-level failure risk, and recommends proactive interventions using graph analytics + machine learning over **100,000+ simulated work orders**.
+Predictive maintenance & operational intelligence for property management — mission control for building operations.
 
-## Quick start
+Analyzes **100,000+ simulated work orders** with XGBoost risk scoring, Prophet forecasting, graph analytics (PageRank, root-cause chains), and an AI Operations Copilot.
+
+```mermaid
+flowchart LR
+  subgraph data [Data Layer]
+    WO[100K Work Orders]
+    CSV[(CSV + insights.json)]
+  end
+  subgraph ml [ML Pipeline]
+    XGB[XGBoost Risk]
+    PRO[Prophet Forecast]
+    HDB[HDBSCAN Clusters]
+    NX[NetworkX Graph]
+  end
+  subgraph app [Application]
+    API[FastAPI / Next API Routes]
+    UI[Next.js Dashboard]
+    COP[AI Copilot]
+  end
+  WO --> CSV
+  CSV --> XGB & PRO & HDB & NX
+  XGB & PRO & HDB & NX --> API
+  API --> UI & COP
+```
+
+## Quick start (local)
 
 ```bash
 cd ~/Documents/kawaii-budget/maintenance-intelligence-graph
-chmod +x start.sh stop.sh
+chmod +x start.sh stop.sh scripts/sync-vercel-data.sh
 ./start.sh
 ```
 
 Open **http://127.0.0.1:3000**
 
-First run generates synthetic data and trains models (~2–4 min). Subsequent starts load cached insights instantly.
+First run generates data (~2–4 min). Later runs use cache.
 
-## Demo scenario
+## Deploy to Vercel (recommended for portfolio)
 
-1. Dashboard shows **Portfolio Health Score** and KPIs
-2. Alert banner: HVAC failures up, Building B at risk, 14+ units flagged
-3. Click **Explain Why** → AI Copilot explains patterns
-4. **Intelligence Graph** → visualize issue chains & root causes
-5. **Predictions** → XGBoost unit risk + Prophet forecast
-6. **Recommendations** ranked by risk reduction & cost savings
+1. Push to GitHub  
+2. [vercel.com/new](https://vercel.com/new) → Import repo  
+3. **Root Directory:** `maintenance-intelligence-graph/frontend`  
+4. Deploy — **do not** set `NEXT_PUBLIC_API_URL`  
+5. Optional: `OPENAI_API_KEY` for GPT copilot  
+
+```bash
+./scripts/sync-vercel-data.sh   # refresh bundled data before push
+git add frontend/src/data/insights.json && git push
+```
+
+## Deploy backend to Railway (optional)
+
+1. New Railway project → deploy from `maintenance-intelligence-graph/backend`  
+2. Uses `Dockerfile` + `railway.toml`  
+3. Set `OPENAI_API_KEY` on Railway  
+4. On Vercel, set `NEXT_PUBLIC_API_URL` = your Railway URL for live ML refresh  
+
+## Features
+
+| Feature | Description |
+|---------|-------------|
+| **Mission Control** | Animated portfolio health, AI insight chips, alert banner |
+| **Risk Heat Map** | Weather-radar tiles + unit drill-down modal |
+| **Intelligence Graph** | Click nodes to illuminate relationships, fullscreen mode |
+| **Forecast** | Prophet chart + XGBoost feature importance |
+| **AI Copilot** | Floating panel, citations, “Explain Why” integration |
+| **Recommendations** | Analysis / impact / schedule modals |
 
 ## Architecture
 
 | Layer | Stack |
 |-------|-------|
-| Frontend | Next.js 15, React 19, TypeScript, Tailwind, Recharts |
-| Backend | FastAPI, Python 3.12, Pydantic |
-| ML | XGBoost, Prophet, HDBSCAN, scikit-learn |
-| Graph | NetworkX (PageRank, community detection, root-cause chains) |
-| AI Copilot | OpenAI GPT-4o-mini (optional) + rule-based RAG fallback |
+| Frontend | Next.js 16, React 19, Tailwind, Framer Motion, Recharts |
+| API (Vercel) | Next.js Route Handlers + bundled `insights.json` |
+| Backend (local/Railway) | FastAPI, XGBoost, Prophet, HDBSCAN, NetworkX |
+| Graph DB (optional) | Neo4j Aura via `neo4j_sync.py` |
+| AI | OpenAI GPT-4o-mini + rule-based RAG fallback |
+
+## Scripts
+
+| Command | Purpose |
+|---------|---------|
+| `./start.sh` | Local frontend + FastAPI |
+| `./stop.sh` | Stop services |
+| `./scripts/sync-vercel-data.sh` | Copy ML cache → frontend for Vercel |
+| `cd frontend && npm test` | Validate bundled insights |
 
 ## API endpoints
 
 | Endpoint | Description |
 |----------|-------------|
 | `GET /api/dashboard` | KPIs, trends, building risks |
-| `GET /api/predictions` | Unit risk scores, forecasts |
-| `GET /api/graph` | Graph analytics & visualization |
-| `GET /api/recommendations` | Proactive action items |
-| `POST /api/copilot` | Natural language queries |
-| `POST /api/pipeline/run` | Regenerate insights |
-
-## Optional: OpenAI Copilot
-
-```bash
-export OPENAI_API_KEY=sk-...
-./start.sh
-```
-
-Without an API key, the copilot uses a rule-based fallback with full access to cached intelligence.
-
-## Deploy to Vercel
-
-The **frontend** deploys to Vercel with bundled demo data (100K work orders, ML outputs). No Python backend required for the live demo.
-
-### Option 1 — Vercel Dashboard (easiest)
-
-1. Push the repo to GitHub
-2. Go to [vercel.com/new](https://vercel.com/new) → Import your repo
-3. Set **Root Directory** to `maintenance-intelligence-graph/frontend`
-4. Click **Deploy**
-
-### Option 2 — Vercel CLI
-
-```bash
-cd ~/Documents/kawaii-budget/maintenance-intelligence-graph
-chmod +x scripts/sync-vercel-data.sh
-./scripts/sync-vercel-data.sh    # refresh bundled insights (optional)
-cd frontend
-npx vercel
-```
-
-### After regenerating ML data locally
-
-```bash
-./scripts/sync-vercel-data.sh   # copies backend/data/cache/insights.json → frontend
-cd frontend && npx vercel --prod
-```
-
-### Optional Vercel env vars
-
-| Variable | Purpose |
-|----------|---------|
-| `OPENAI_API_KEY` | GPT-powered copilot on Vercel |
-
-Do **not** set `NEXT_PUBLIC_API_URL` on Vercel — the app uses built-in Next.js API routes with bundled data.
-
-### Full stack (optional)
-
-Deploy the Python backend separately on [Railway](https://railway.app) and set `NEXT_PUBLIC_API_URL` in Vercel to your Railway URL for live ML pipeline refresh.
-
-## Regenerate data
-
-```bash
-cd backend
-source .venv/bin/activate
-python scripts/seed_demo_cache.py
-```
+| `GET /api/insights` | Full intelligence payload |
+| `GET /api/graph` | Graph visualization data |
+| `POST /api/copilot` | Natural language + citations |
 
 ## Project structure
 
 ```
 maintenance-intelligence-graph/
-├── backend/
-│   ├── app/
-│   │   ├── data/generate_work_orders.py   # 100K synthetic work orders
-│   │   ├── pipeline/                      # ML + graph analytics
-│   │   └── services/copilot.py            # AI assistant
-│   └── scripts/seed_demo_cache.py
-└── frontend/                              # Next.js dashboard
+├── frontend/          # Next.js (deploy to Vercel)
+│   └── src/data/insights.json
+├── backend/           # FastAPI ML pipeline (Railway/local)
+├── scripts/
+├── docs/
+└── .github/workflows/ci.yml
 ```
 
 ## Resume bullets
 
-- Built an AI-powered predictive maintenance platform using Neo4j-style graph analytics, XGBoost, and NetworkX to identify recurring maintenance patterns across 100K+ simulated work orders and forecast unit-level failure risk
-- Developed a Maintenance Intelligence Graph and AI Copilot using FastAPI, OpenAI, and Next.js, generating proactive maintenance recommendations that reduced simulated repeat maintenance events
+- Built an AI-powered predictive maintenance platform using graph analytics, XGBoost, and NetworkX across 100K+ simulated work orders with unit-level failure risk forecasting  
+- Developed a Maintenance Intelligence Graph and Operations Copilot with FastAPI, OpenAI, and Next.js; deployed production demo on Vercel with proactive maintenance recommendations  
+
+## License
+
+MIT — see [LICENSE](LICENSE)

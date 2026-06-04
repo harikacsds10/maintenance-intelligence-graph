@@ -19,7 +19,7 @@ export function HeroHealthScore({ score, delta = 3 }: HeroHealthScoreProps) {
   }, [score, spring]);
 
   return (
-    <div className="flex flex-col items-center py-10">
+    <div className="flex flex-col items-center py-8 md:py-10">
       <div className="mb-2 h-px w-48 bg-gradient-to-r from-transparent via-[#1F2430] to-transparent" />
       <p className="text-xs font-medium uppercase tracking-[0.25em] text-[#94A3B8]">
         Portfolio Health
@@ -31,15 +31,18 @@ export function HeroHealthScore({ score, delta = 3 }: HeroHealthScoreProps) {
         transition={{ duration: 0.6, ease: "easeOut" }}
       >
         <div className="absolute inset-0 scale-150 rounded-full bg-[#8B5CF6]/20 blur-3xl" />
-        <span className="relative block text-8xl font-bold tabular-nums tracking-tight text-[#F8FAFC] ai-glow-text">
+        <span className="relative block text-7xl font-bold tabular-nums tracking-tight text-[#F8FAFC] md:text-8xl ai-glow-text">
           {display}
         </span>
       </motion.div>
+      <p className="max-w-md text-center text-sm text-[#94A3B8]">
+        Predictive maintenance intelligence across 100,000+ simulated work orders
+      </p>
       <motion.p
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 0.8 }}
-        className="flex items-center gap-1.5 text-sm font-medium text-[#22C55E]"
+        className="mt-3 flex items-center gap-1.5 text-sm font-medium text-[#22C55E]"
       >
         ↑ +{delta} This Month
       </motion.p>

@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import { motion } from "framer-motion";
 import { IssueBarChart, VolumeChart } from "@/components/Charts";
 import { HeroHealthScore } from "@/components/HeroHealthScore";
@@ -7,7 +8,11 @@ import { AIInsights } from "@/components/AIInsights";
 import { RiskHeatMap } from "@/components/RiskHeatMap";
 import { RecommendationFeed } from "@/components/RecommendationFeed";
 import { GlassCard } from "@/components/ui/GlassCard";
-import type { DashboardData, Insights } from "@/lib/api";
+import { DemoBadge } from "@/components/DemoBadge";
+import { AlertBanner } from "@/components/AlertBanner";
+import { BuildingDrillDown } from "@/components/BuildingDrillDown";
+import { MainContent } from "@/components/MainContent";
+import type { BuildingRisk, DashboardData, Insights } from "@/lib/api";
 import { formatCurrency, formatNumber } from "@/lib/utils";
 
 interface DashboardClientProps {
@@ -21,20 +26,28 @@ export function DashboardClient({ dashboard, insights }: DashboardClientProps) {
   const recommendations = insights.recommendations ?? [];
   const totalSavings = recommendations.reduce((s, r) => s + r.estimated_savings, 0);
   const topBuilding = building_risks[0];
+  const [selectedBuilding, setSelectedBuilding] = useState<BuildingRisk | null>(null);
 
   return (
-    <div className="p-8 pr-[396px]">
+    <MainContent>
       <motion.header
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        className="mb-2 text-center"
+        className="mb-4 flex flex-col items-center gap-3 text-center"
       >
         <p className="text-[10px] font-medium uppercase tracking-[0.3em] text-[#94A3B8]">
           Mission Control · Property Operations
         </p>
+        <DemoBadge />
       </motion.header>
 
       <HeroHealthScore score={kpis.portfolio_health_score} delta={3} />
+
+      <AlertBanner
+        hvacChange={kpis.hvac_failure_change_pct}
+        unitsAtRisk={high_risk_summary.units_at_risk}
+        buildingLabel={topBuilding ? `${topBuilding.property_id} ${topBuilding.label}` : "Building B"}
+      />
 
       <AIInsights
         hvacChange={kpis.hvac_failure_change_pct}
@@ -57,7 +70,7 @@ export function DashboardClient({ dashboard, insights }: DashboardClientProps) {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.6 + i * 0.05 }}
             >
-              <p className="text-[10px] uppercase tracking-wider text-[#94A3B8]">
+              <p className="text-[10px] font-medium uppercase tracking-[0.2em] text-[#94A3B8]">
                 {kpi.label}
               </p>
               <p className="mt-1 text-xl font-bold text-[#F8FAFC]">{kpi.value}</p>
@@ -67,21 +80,30 @@ export function DashboardClient({ dashboard, insights }: DashboardClientProps) {
       </div>
 
       <div className="mt-8">
-        <h2 className="mb-4 text-sm font-semibold text-[#F8FAFC]">
+        <h2 className="mb-4 text-sm font-semibold tracking-wide text-[#F8FAFC]">
           Portfolio Risk Heat Map
         </h2>
-        <RiskHeatMap buildings={building_risks} />
+        <RiskHeatMap
+          buildings={building_risks}
+          onSelectBuilding={setSelectedBuilding}
+        />
       </div>
+
+      <BuildingDrillDown
+        building={selectedBuilding}
+        units={insights.unit_risk_predictions}
+        onClose={() => setSelectedBuilding(null)}
+      />
 
       <div className="mt-8 grid gap-6 lg:grid-cols-2">
         <GlassCard>
-          <h2 className="mb-4 text-sm font-semibold text-[#F8FAFC]">
+          <h2 className="mb-4 text-sm font-semibold tracking-wide text-[#F8FAFC]">
             Maintenance Volume
           </h2>
           <VolumeChart data={monthly_trend} />
         </GlassCard>
         <GlassCard>
-          <h2 className="mb-4 text-sm font-semibold text-[#F8FAFC]">
+          <h2 className="mb-4 text-sm font-semibold tracking-wide text-[#F8FAFC]">
             Issue Distribution
           </h2>
           <IssueBarChart data={issue_breakdown} />
@@ -89,8 +111,8 @@ export function DashboardClient({ dashboard, insights }: DashboardClientProps) {
       </div>
 
       <div className="mt-8">
-        <div className="mb-4 flex items-center gap-2">
-          <h2 className="text-sm font-semibold text-[#F8FAFC]">
+        <div className="mb-4 flex flex-wrap items-center gap-2">
+          <h2 className="text-sm font-semibold tracking-wide text-[#F8FAFC]">
             AI Recommendations
           </h2>
           <span className="rounded-full bg-[#8B5CF6]/20 px-2 py-0.5 text-[10px] font-medium text-[#8B5CF6]">
@@ -100,10 +122,10 @@ export function DashboardClient({ dashboard, insights }: DashboardClientProps) {
         <RecommendationFeed recommendations={recommendations} />
       </div>
 
-      <p className="mt-8 text-center text-[10px] text-[#94A3B8]">
+      <p className="mt-8 text-center text-[10px] tracking-wide text-[#94A3B8]">
         {formatNumber(kpis.total_work_orders)} work orders · {kpis.total_units} units ·{" "}
         {kpis.total_properties} properties
       </p>
-    </div>
+    </MainContent>
   );
 }

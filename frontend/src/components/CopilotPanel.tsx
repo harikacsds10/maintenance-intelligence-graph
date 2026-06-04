@@ -1,9 +1,10 @@
 "use client";
 
 import { Bot, ChevronLeft, ChevronRight, Send, Sparkles } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { postAPI } from "@/lib/api";
+import { COPILOT_ASK_EVENT } from "@/lib/copilot-events";
 import { cn } from "@/lib/utils";
 
 const PROMPTS = [
@@ -32,6 +33,7 @@ function TypingText({ text }: { text: string }) {
     }, 12);
     return () => clearInterval(interval);
   }, [text]);
+
   return (
     <span className={cn(!done && "typing-cursor")}>
       {displayed.split("\n").map((line, idx) => (
@@ -45,46 +47,73 @@ function TypingText({ text }: { text: string }) {
 }
 
 export function CopilotPanel() {
-  const [collapsed, setCollapsed] = useState(false);
+  const [collapsed, setCollapsed] = useState(true);
   const [query, setQuery] = useState("");
   const [answer, setAnswer] = useState<string | null>(null);
+  const [citations, setCitations] = useState<string[]>([]);
   const [loading, setLoading] = useState(false);
   const [source, setSource] = useState<string | null>(null);
 
-  async function ask(q: string) {
+  useEffect(() => {
+    const mq = window.matchMedia("(min-width: 1024px)");
+    setCollapsed(!mq.matches);
+    const fn = () => setCollapsed(!mq.matches);
+    mq.addEventListener("change", fn);
+    return () => mq.removeEventListener("change", fn);
+  }, []);
+
+  const ask = useCallback(async (q: string) => {
     if (!q.trim()) return;
+    setCollapsed(false);
     setLoading(true);
     setAnswer(null);
+    setCitations([]);
     try {
-      const res = await postAPI<{ answer: string; source: string }>("/api/copilot", {
-        query: q,
-      });
+      const res = await postAPI<{
+        answer: string;
+        source: string;
+        citations?: string[];
+      }>("/api/copilot", { query: q });
       setAnswer(res.answer);
       setSource(res.source);
+      setCitations(res.citations ?? []);
     } catch {
-      setAnswer("Backend unavailable. Run ./start.sh from the project root.");
+      setAnswer("Could not reach the copilot API. Refresh the page or redeploy.");
       setSource("error");
     } finally {
       setLoading(false);
     }
-  }
+  }, []);
+
+  useEffect(() => {
+    const handler = (e: Event) => {
+      const detail = (e as CustomEvent<{ query: string }>).detail;
+      if (detail?.query) {
+        setQuery(detail.query);
+        ask(detail.query);
+      }
+    };
+    window.addEventListener(COPILOT_ASK_EVENT, handler);
+    return () => window.removeEventListener(COPILOT_ASK_EVENT, handler);
+  }, [ask]);
 
   if (collapsed) {
     return (
       <button
         type="button"
         onClick={() => setCollapsed(false)}
-        className="fixed right-0 top-1/2 z-40 flex -translate-y-1/2 items-center gap-1 rounded-l-lg border border-r-0 border-[#8B5CF6]/30 bg-[#111318]/95 px-2 py-4 text-[#8B5CF6] backdrop-blur-md transition hover:bg-[#8B5CF6]/10"
+        className="fixed bottom-4 right-4 z-40 flex items-center gap-2 rounded-full border border-[#8B5CF6]/40 bg-[#111318]/95 px-4 py-3 text-sm text-[#8B5CF6] shadow-lg backdrop-blur-md transition hover:bg-[#8B5CF6]/15 lg:bottom-auto lg:right-0 lg:top-1/2 lg:-translate-y-1/2 lg:rounded-l-lg lg:rounded-r-none lg:px-2 lg:py-4"
         aria-label="Open Operations Copilot"
       >
-        <ChevronLeft className="h-4 w-4" />
+        <ChevronLeft className="hidden h-4 w-4 lg:block" />
         <Bot className="h-5 w-5" />
+        <span className="lg:hidden">Copilot</span>
       </button>
     );
   }
 
   return (
-    <aside className="fixed right-0 top-0 z-40 flex h-full w-[380px] flex-col border-l border-[#1F2430] bg-[#111318]/80 backdrop-blur-xl">
+    <aside className="fixed inset-y-0 right-0 z-40 flex w-full flex-col border-l border-[#1F2430] bg-[#111318]/95 backdrop-blur-xl sm:w-[380px]">
       <div className="flex items-center justify-between border-b border-[#1F2430] px-4 py-4">
         <div className="flex items-center gap-2">
           <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#8B5CF6]/20">
@@ -92,7 +121,7 @@ export function CopilotPanel() {
           </div>
           <div>
             <p className="text-sm font-semibold text-[#F8FAFC]">Operations Copilot</p>
-            <p className="text-[10px] text-[#94A3B8]">AI · 100K work orders</p>
+            <p className="text-[10px] tracking-wide text-[#94A3B8]">AI · 100K work orders</p>
           </div>
         </div>
         <button
@@ -155,8 +184,20 @@ export function CopilotPanel() {
               className="text-sm leading-relaxed text-[#F8FAFC]"
             >
               <TypingText text={answer} />
+              {citations.length > 0 && (
+                <div className="mt-4 space-y-1 rounded-lg border border-[#1F2430] bg-[#08090D]/60 p-3">
+                  <p className="text-[10px] font-semibold uppercase tracking-wider text-[#8B5CF6]">
+                    Sources
+                  </p>
+                  {citations.map((c, i) => (
+                    <p key={i} className="text-[10px] text-[#94A3B8]">
+                      {c}
+                    </p>
+                  ))}
+                </div>
+              )}
               {source && (
-                <p className="mt-4 text-[10px] text-[#94A3B8]">
+                <p className="mt-3 text-[10px] text-[#94A3B8]">
                   {source === "openai" ? "GPT-4o-mini" : "Intelligence engine"}
                 </p>
               )}

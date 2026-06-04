@@ -22,7 +22,7 @@ export function Sidebar() {
   const pathname = usePathname();
 
   return (
-    <aside className="fixed inset-y-0 left-0 z-30 flex w-56 flex-col border-r border-[#1F2430] bg-[#08090D]/95 backdrop-blur-xl">
+    <aside className="fixed inset-y-0 left-0 z-30 hidden w-56 flex-col border-r border-[#1F2430] bg-[#08090D]/95 backdrop-blur-xl md:flex">
       <div className="flex items-center gap-3 border-b border-[#1F2430] px-4 py-5">
         <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#8B5CF6]/20 ring-1 ring-[#8B5CF6]/30">
           <Radio className="h-4 w-4 text-[#8B5CF6]" />

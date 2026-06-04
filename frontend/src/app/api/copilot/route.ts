@@ -8,12 +8,19 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "query required" }, { status: 400 });
   }
 
-  const apiKey = process.env.OPENAI_API_KEY;
   const insights = getInsights();
+  const apiKey = process.env.OPENAI_API_KEY;
 
   if (apiKey) {
     try {
-      const context = buildContext(insights);
+      const context = [
+        `Portfolio health: ${insights.kpis.portfolio_health_score}`,
+        `Work orders: ${insights.kpis.total_work_orders}`,
+        ...(insights.building_risks?.slice(0, 5).map(
+          (b) => `Building ${b.label} risk=${b.risk_score}`
+        ) ?? []),
+      ].join("\n");
+
       const res = await fetch("https://api.openai.com/v1/chat/completions", {
         method: "POST",
         headers: {
@@ -26,7 +33,7 @@ export async function POST(req: Request) {
             {
               role: "system",
               content:
-                "You are the Maintenance Intelligence Copilot. Answer using ONLY the provided data. Be concise and cite buildings/units/metrics.",
+                "You are the Maintenance Intelligence Copilot. Answer using ONLY the provided data. Be concise. End with a Sources line listing 2-3 data points used.",
             },
             { role: "user", content: `Data:\n${context}\n\nQuestion: ${query}` },
           ],
@@ -37,28 +44,18 @@ export async function POST(req: Request) {
       if (res.ok) {
         const data = await res.json();
         const answer = data.choices?.[0]?.message?.content ?? "";
-        return NextResponse.json({ answer, source: "openai", query });
+        const fallback = answerQuery(query, insights);
+        return NextResponse.json({
+          answer,
+          source: "openai",
+          query,
+          citations: fallback.citations,
+        });
       }
     } catch {
-      /* fall through to rules */
+      /* fallback */
     }
   }
 
   return NextResponse.json(answerQuery(query, insights));
-}
-
-function buildContext(insights: ReturnType<typeof getInsights>): string {
-  const kpis = insights.kpis;
-  const lines = [
-    `Portfolio Health: ${kpis.portfolio_health_score}`,
-    `Work Orders: ${kpis.total_work_orders}`,
-    `HVAC change: ${kpis.hvac_failure_change_pct}%`,
-  ];
-  for (const b of insights.building_risks.slice(0, 5)) {
-    lines.push(`Building ${b.label} risk=${b.risk_score}`);
-  }
-  for (const r of insights.recommendations.slice(0, 5)) {
-    lines.push(`Rec: ${r.action}`);
-  }
-  return lines.join("\n");
 }

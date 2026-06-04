@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Sidebar } from "@/components/Sidebar";
 import { CopilotPanel } from "@/components/CopilotPanel";
+import { MobileNav } from "@/components/MobileNav";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -17,6 +18,10 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Maintenance Intelligence Graph",
   description: "Mission control for building operations — predictive maintenance AI",
+  openGraph: {
+    title: "Maintenance Intelligence Graph",
+    description: "Predictive maintenance across 100K+ work orders",
+  },
 };
 
 export default function RootLayout({
@@ -27,12 +32,13 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} h-full font-sans antialiased`}
     >
-      <body className="bg-mission min-h-full text-[#F8FAFC]">
+      <body className="bg-mission min-h-full font-sans text-[#F8FAFC]">
         <Sidebar />
-        <main className="ml-56 min-h-screen">{children}</main>
+        <main className="min-h-screen pb-16 md:pb-0 md:pl-56">{children}</main>
         <CopilotPanel />
+        <MobileNav />
       </body>
     </html>
   );

@@ -1,12 +1,14 @@
 {
-  "name": "frontend",
-  "version": "0.1.0",
+  "name": "maintenance-intelligence-graph",
+  "version": "1.0.0",
+  "description": "Predictive maintenance & operational intelligence for property management",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "node scripts/validate-insights.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",
